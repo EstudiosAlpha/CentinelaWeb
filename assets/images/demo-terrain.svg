@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 760" fill="none">
+  <defs>
+    <pattern id="forest" width="22" height="24" patternUnits="userSpaceOnUse"><circle cx="6" cy="8" r="1.6" fill="#9cac81" opacity=".45"/><circle cx="17" cy="20" r="1" fill="#9cac81" opacity=".5"/></pattern>
+    <pattern id="grid" width="72" height="76" patternUnits="userSpaceOnUse"><path d="M72 0H0V76" stroke="#798975" stroke-opacity=".14" stroke-width=".6"/></pattern>
+  </defs>
+  <path fill="#eae9d9" d="M0 0h360v760H0z"/>
+  <path d="M130 0H360V315C319 294 309 244 263 250S178 235 188 184 120 116 130 0Z" fill="#c5d5aa"/>
+  <path d="M0 221C64 227 113 277 102 339S165 423 128 495 57 557 71 643 17 738 0 742Z" fill="#cfdbb6"/>
+  <path d="M360 408C298 400 258 458 280 512S233 557 215 624 261 698 227 760H360Z" fill="#c0d1a2"/>
+  <path d="M130 0H360V315C319 294 309 244 263 250S178 235 188 184 120 116 130 0ZM0 221C64 227 113 277 102 339S165 423 128 495 57 557 71 643 17 738 0 742ZM360 408C298 400 258 458 280 512S233 557 215 624 261 698 227 760H360Z" fill="url(#forest)"/>
+  <g stroke="#b5b997" stroke-width=".9" opacity=".7">
+    <path d="M179-20C114 121 244 119 220 196S331 249 378 329M199-20C134 117 264 130 240 196S338 228 388 315M219-20C155 112 282 142 260 199S345 210 398 307M239-20C178 108 301 145 281 196S358 192 408 302"/>
+    <path d="M-25 207C67 193 152 284 125 344S174 419 155 496 62 570 97 649 35 761-12 779M-25 187C81 175 173 281 149 346S195 423 177 501 84 579 118 655 58 779 7 798M-25 167C86 156 197 277 172 350S216 425 199 506 105 581 140 659 79 791 30 814"/>
+    <path d="M384 370C306 355 226 424 247 500S208 563 187 634 218 710 179 780M384 350C291 336 208 425 226 501S188 560 166 634 195 710 158 780M384 330C287 313 188 421 206 501S166 560 146 634 175 710 138 780"/>
+  </g>
+  <path d="M330-20C286 95 344 187 288 314S193 432 213 543 163 666 171 780" stroke="#adcbd0" stroke-width="9"/>
+  <path d="M330-20C286 95 344 187 288 314S193 432 213 543 163 666 171 780" stroke="#c7e0e3" stroke-width="5"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-20 652L104 526 138 404 203 306 171 220 52 109 43-20M-20 327L94 350 138 404 274 460 380 432" stroke="#d3cbb2" stroke-width="12"/>
+    <path d="M-20 652L104 526 138 404 203 306 171 220 52 109 43-20M-20 327L94 350 138 404 274 460 380 432" stroke="#fffdf4" stroke-width="8"/>
+    <path d="M82 760L96 673 104 526 42 471 94 350 116 248 171 220 272 127 360 151M203 306L305 340 359 318M274 460L313 582 292 667 360 706" stroke="#fcfaf1" stroke-width="3.5"/>
+    <path d="M26 762L52 618 64 584 107 561 154 548 163 503 140 476 157 434 195 404 233 390 263 359 255 325 231 294 244 255" stroke="#b1a489" stroke-width="1.6" stroke-dasharray="4 4"/>
+  </g>
+  <g fill="#d6d1be" stroke="#bdb8a9" stroke-width=".5">
+    <path d="M108 374l13 7-7 12-13-7zM94 390l12 6-5 10-12-6zM123 425l18 7-4 13-19-7zM154 370l12 8-8 13-12-8zM169 338l16 10-7 11-16-10zM188 257l14-5 5 14-14 5z"/>
+  </g>
+  <path fill="url(#grid)" d="M0 0h360v760H0z"/>
+  <g font-family="system-ui,sans-serif" fill="#79816b" text-anchor="middle">
+    <text x="224" y="101" font-size="10" letter-spacing="2">SIERRA DEMO</text>
+    <text x="78" y="446" font-size="11" fill="#6a705f">Los Pinos</text>
+    <text x="289" y="585" font-size="9" letter-spacing="1.5" transform="rotate(-76 289 585)">ARROYO VERDE</text>
+    <text x="71" y="267" font-size="9">620</text><text x="245" y="183" font-size="9">780</text><text x="87" y="689" font-size="9">540</text>
+    <text x="294" y="213" font-size="9">△ 842</text>
+  </g>
+</svg>

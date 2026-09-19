@@ -20,6 +20,7 @@
     <link rel="icon" href="assets/images/centinela-app-icon.png" type="image/png" />
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="tutorials.css?v=20260919-demo" />
   </head>
   <body>
     <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
@@ -214,39 +215,37 @@
       <section class="section tutorials" id="tutoriales" aria-labelledby="tutorials-title">
         <div class="shell">
           <div class="section-heading reveal">
-            <p class="eyebrow">Tutoriales</p>
-            <h2 id="tutorials-title">Videotutoriales </h2>
+            <p class="eyebrow">TUTORIALES INTERACTIVOS</p>
+            <h2 id="tutorials-title">Aprende tocando.</h2>
             <p>
-              Aquí encontrarás los tutoriales destacados para empezar a usar Centinela.
+              Explora las herramientas de Centinela como en tu iPhone. Elige una demo y sigue los pasos.
             </p>
           </div>
 
           <div class="tutorial-layout">
-            <div class="iphone tutorial-phone reveal" aria-label="Maqueta de iPhone para tutoriales">
-              <div class="iphone-screen tutorial-screen" id="tutorial-preview">
-                <div class="tutorial-placeholder">
-                  <span data-icon="video"></span>
-                  <strong>Selecciona un tutorial</strong>
-                  <small>El vídeo se reproducirá con formato vertical dentro del iPhone.</small>
+            <div class="tutorial-player reveal">
+              <div class="demo-mode"><span aria-hidden="true"></span>Demo interactiva · iPhone</div>
+              <div class="iphone tutorial-phone" aria-label="Demo interactiva de Centinela">
+                <div class="iphone-screen tutorial-screen" id="tutorial-preview">
+                  <noscript>Activa JavaScript para probar las herramientas de Centinela.</noscript>
                 </div>
               </div>
+              <div id="tutorial-guide" class="demo-guide"></div>
             </div>
 
             <div class="tutorial-list">
-              <!-- TODO: Sustituye data-video por los enlaces reales de YouTube, Vimeo o MP4. -->
               <button
                 class="tutorial-card reveal"
                 type="button"
                 aria-pressed="false"
                 data-title="Cómo crear un waypoint sobre el mapa"
                 data-description="Aprende a marcar puntos clave sobre el mapa y usarlos como referencia operativa."
-                data-video="assets/videos/waypoint sobre mapa.MP4"
-                data-poster="assets/images/tutorial-posters/waypoint-sobre-mapa.png"
+                data-demo="waypoint"
               >
                 <span data-icon="waypoint"></span>
                 <strong>Cómo crear un waypoint sobre el mapa</strong>
                 <small>Marca posiciones clave con precisión.</small>
-                <em>Mostrar en iPhone</em>
+                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
               <button
                 class="tutorial-card reveal"
@@ -254,13 +253,12 @@
                 aria-pressed="false"
                 data-title="Cómo grabar una ruta"
                 data-description="Registra desplazamientos y guarda recorridos para consultarlos más tarde."
-                data-video="assets/videos/Grabar una ruta.MP4"
-                data-poster="assets/images/tutorial-posters/grabar-una-ruta.png"
+                data-demo="record"
               >
                 <span data-icon="record"></span>
                 <strong>Cómo grabar una ruta</strong>
                 <small>Controla cada tramo de tu recorrido.</small>
-                <em>Mostrar en iPhone</em>
+                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
               <button
                 class="tutorial-card reveal"
@@ -268,13 +266,12 @@
                 aria-pressed="false"
                 data-title="Cómo usar capas de mapa"
                 data-description="Gestiona información adicional del terreno desde la vista de navegación."
-                data-video="assets/videos/capas.MP4"
-                data-poster="assets/images/tutorial-posters/capas.png"
+                data-demo="layers"
               >
                 <span data-icon="layers"></span>
                 <strong>Cómo usar capas de mapa</strong>
                 <small>Activa información táctica cuando la necesites.</small>
-                <em>Mostrar en iPhone</em>
+                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
               <button
                 class="tutorial-card reveal"
@@ -282,13 +279,12 @@
                 aria-pressed="false"
                 data-title="Cómo dibujar en el mapa"
                 data-description="Dibuja líneas, zonas, símbolos y anotaciones directamente sobre el mapa."
-                data-video="assets/videos/dibujar zonas.MP4"
-                data-poster="assets/images/tutorial-posters/dibujar-zonas.png"
+                data-demo="draw"
               >
                 <span data-icon="draw"></span>
                 <strong>Cómo dibujar en el mapa</strong>
                 <small>Traza referencias visuales sobre el terreno.</small>
-                <em>Mostrar en iPhone</em>
+                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
               <button
                 class="tutorial-card reveal"
@@ -296,13 +292,12 @@
                 aria-pressed="false"
                 data-title="Cómo usar MEDEVAC"
                 data-description="Prepara información crítica de evacuación médica de forma rápida."
-                data-video="assets/videos/medevac.MP4"
-                data-poster="assets/images/tutorial-posters/medevac.png"
+                data-demo="medevac"
               >
                 <span data-icon="medevac"></span>
                 <strong>Cómo usar MEDEVAC</strong>
                 <small>Completa datos críticos con rapidez.</small>
-                <em>Mostrar en iPhone</em>
+                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
             </div>
           </div>
@@ -393,8 +388,9 @@
         </nav>
       </div>
     </footer>
-    <script src="i18n.js"></script>
+    <script src="i18n.js?v=20260919-demo"></script>
     <script src="i18n-extra.js"></script>
-    <script src="script.js"></script>
+    <script src="script.js?v=20260919-demo"></script>
+    <script src="tutorials.js?v=20260919-demo"></script>
   </body>
 </html>
