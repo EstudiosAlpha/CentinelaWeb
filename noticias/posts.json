@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-06-centinela-2-6",
+    "title": "Centinela 2.6 · Qué se ve desde un punto del mapa",
+    "date": "2026-12-06T07:17:37.000Z",
+    "dateLabel": "6 de diciembre de 2026",
+    "file": "2026-12-06-centinela-2-6.html",
+    "image": "../assets/images/news-relief.webp",
+    "excerpt": "Vistas ocultas estima qué partes del relieve se ven desde el lugar que elijas."
+  },
+  {
+    "id": "2026-11-22-centinela-2-5",
+    "title": "Centinela 2.5 · Ortofotos más fluidas y más mapas GeoTIFF",
+    "date": "2026-11-22T07:43:11.000Z",
+    "dateLabel": "22 de noviembre de 2026",
+    "file": "2026-11-22-centinela-2-5.html",
+    "image": "../assets/images/news-raster.webp",
+    "excerpt": "Centinela abre ortofotos de gran tamaño por teselas. Al acercarte, carga el detalle de la zona que estás consultando."
+  },
+  {
+    "id": "2026-11-01-centinela-2-4",
+    "title": "Centinela 2.4 · Los mapas se preparan en segundo plano",
+    "date": "2026-11-01T04:40:46.000Z",
+    "dateLabel": "1 de noviembre de 2026",
+    "file": "2026-11-01-centinela-2-4.html",
+    "image": "../assets/images/news-layers.webp",
+    "excerpt": "Puedes seguir moviéndote por el mapa mientras Centinela prepara la cartografía sin conexión."
+  },
+  {
+    "id": "2026-10-31-centinela-2-3",
+    "title": "Centinela 2.3 · Distancia y rumbo a un punto",
+    "date": "2026-10-31T17:15:40.000Z",
+    "dateLabel": "31 de octubre de 2026",
+    "file": "2026-10-31-centinela-2-3.html",
+    "image": null,
+    "excerpt": "Al seleccionar un punto del mapa puedes consultar la distancia y el rumbo desde tu posición."
+  },
+  {
+    "id": "2026-10-25-centinela-2-2",
+    "title": "Centinela 2.2 · Anillos de distancia en el mapa",
+    "date": "2026-10-25T22:59:38.000Z",
+    "dateLabel": "25 de octubre de 2026",
+    "file": "2026-10-25-centinela-2-2.html",
+    "image": null,
+    "excerpt": "Los nuevos sectores muestran anillos que acompañan tu posición al desplazarte."
+  },
+  {
+    "id": "2026-10-12-centinela-2-1",
+    "title": "Centinela 2.1 · Cartografía sin conexión desde un ZIP",
+    "date": "2026-10-12T18:52:40.000Z",
+    "dateLabel": "12 de octubre de 2026",
+    "file": "2026-10-12-centinela-2-1.html",
+    "image": null,
+    "excerpt": "Centinela reconoce mapas incluidos en paquetes de datos y archivos ZIP."
+  },
+  {
+    "id": "2026-10-05-centinela-2-0",
+    "title": "Centinela 2.0 · Dibujo a mano alzada en el mapa",
+    "date": "2026-10-05T19:10:12.000Z",
+    "dateLabel": "5 de octubre de 2026",
+    "file": "2026-10-05-centinela-2-0.html",
+    "image": null,
+    "excerpt": "Centinela incorpora dibujos con varios trazos que también se ven en el Apple Watch."
+  },
+  {
+    "id": "2026-09-29-centinela-1-9",
+    "title": "Centinela 1.9 · Puntos de paso desde KML y KMZ",
+    "date": "2026-09-29T17:46:05.000Z",
+    "dateLabel": "29 de septiembre de 2026",
+    "file": "2026-09-29-centinela-1-9.html",
+    "image": null,
+    "excerpt": "Las colecciones de puntos mantienen sus nombres, descripciones y altitudes al importarse desde KML o KMZ."
+  },
+  {
+    "id": "2026-09-27-centinela-1-8",
+    "title": "Centinela 1.8 · Transparencia para cada mapa",
+    "date": "2026-09-27T23:26:27.000Z",
+    "dateLabel": "27 de septiembre de 2026",
+    "file": "2026-09-27-centinela-1-8.html",
+    "image": null,
+    "excerpt": "Puedes ajustar la transparencia de un mapa sin conexión mientras ves cómo encaja sobre el mapa base."
+  },
+  {
+    "id": "2026-09-15-centinela-1-7",
+    "title": "Centinela 1.7 · Edición de rutas punto a punto",
+    "date": "2026-09-15T13:43:17.000Z",
+    "dateLabel": "15 de septiembre de 2026",
+    "file": "2026-09-15-centinela-1-7.html",
+    "image": null,
+    "excerpt": "El editor permite mover, añadir o eliminar puntos de una ruta con una vista previa sobre el mapa."
+  },
+  {
     "id": "2026-08-17-213400",
     "title": "Centinela 1.6",
     "date": "2026-08-17T19:34:00.000Z",

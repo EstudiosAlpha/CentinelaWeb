@@ -8,6 +8,31 @@
   };
 
   const rows = [
+    ["Navegación táctica", "Tactical navigation", "Navigazione tattica", "Navigation tactique", "Navegação tática"],
+    ["El terreno,", "The terrain,", "Il terreno,", "Le terrain,", "O terreno,"],
+    ["en tu mano.", "in your hands.", "nelle tue mani.", "en main.", "na tua mão."],
+    ["Planifica rutas, marca waypoints y lleva tus mapas sin conexión con Centinela.", "Plan routes, mark waypoints and take your maps offline with Centinela.", "Pianifica percorsi, segna waypoint e porta con te le mappe offline con Centinela.", "Préparez vos itinéraires, placez des points de repère et emportez vos cartes hors ligne avec Centinela.", "Planeia percursos, marca waypoints e leva os teus mapas offline com a Centinela."],
+    ["Descargar la app", "Download the app", "Scarica l’app", "Télécharger l’app", "Descarregar a app"],
+    ["Probar la demo", "Try the demo", "Prova la demo", "Essayer la démo", "Experimentar a demo"],
+    ["Última versión", "Latest release", "Ultima versione", "Dernière version", "Última versão"],
+    ["Diario de versiones", "Release journal", "Diario delle versioni", "Journal des versions", "Diário de versões"],
+    ["Últimas novedades", "Latest updates", "Ultime novità", "Dernières nouveautés", "Últimas novidades"],
+    ["Ver todas las noticias", "View all news", "Tutte le notizie", "Toutes les actualités", "Ver todas as notícias"],
+    ["6 dic 2026", "Dec 6, 2026", "6 dic 2026", "6 déc. 2026", "6 dez. 2026"],
+    ["22 nov 2026", "Nov 22, 2026", "22 nov 2026", "22 nov. 2026", "22 nov. 2026"],
+    ["1 nov 2026", "Nov 1, 2026", "1 nov 2026", "1 nov. 2026", "1 nov. 2026"],
+    ["«Vistas ocultas» llega al mapa", "Terrain visibility on the map", "La visibilità del terreno sulla mappa", "La visibilité du relief sur la carte", "A visibilidade do relevo no mapa"],
+    ["Consulta qué parte del relieve es visible desde un punto y guarda la estimación en una capa KMZ.", "See which parts of the terrain are visible from a point and save the estimate as a KMZ layer.", "Verifica quali parti del terreno sono visibili da un punto e salva la stima come livello KMZ.", "Estimez les parties du relief visibles depuis un point et enregistrez le résultat dans une couche KMZ.", "Consulta que partes do relevo são visíveis a partir de um ponto e guarda a estimativa numa camada KMZ."],
+    ["Ortofotos más fluidas", "Smoother orthophoto browsing", "Ortofoto più fluide", "Des orthophotos plus fluides", "Ortofotos mais fluidas"],
+    ["Recorre imágenes de gran tamaño con mayor fluidez y abre mapas MBTiles desde Archivos.", "Browse large images more smoothly and open MBTiles maps from Files.", "Esplora immagini di grandi dimensioni con maggiore fluidità e apri le mappe MBTiles da File.", "Parcourez de grandes images avec plus de fluidité et ouvrez des cartes MBTiles depuis Fichiers.", "Explora imagens grandes com maior fluidez e abre mapas MBTiles a partir de Ficheiros."],
+    ["Mapas en segundo plano", "Background map preparation", "Mappe in background", "Préparation des cartes en arrière-plan", "Mapas em segundo plano"],
+    ["Sigue recorriendo el mapa mientras se prepara la cartografía sin conexión.", "Keep exploring while your offline maps are being prepared.", "Continua a esplorare mentre l’app prepara le mappe offline.", "Continuez à explorer pendant la préparation de vos cartes hors ligne.", "Continua a explorar enquanto a aplicação prepara os mapas offline."],
+    ["Tutoriales interactivos", "Interactive tutorials", "Tutorial interattivi", "Tutoriels interactifs", "Tutoriais interativos"],
+    ["Prueba Centinela", "Try Centinela", "Prova Centinela", "Essayez Centinela", "Experimenta a Centinela"],
+    ["Del mapa a la muñeca", "From map to wrist", "Dalla mappa al polso", "De la carte au poignet", "Do mapa ao pulso"],
+    ["Prepara la ruta en el iPad, registra el recorrido con el iPhone y consulta tus waypoints desde el Apple Watch.", "Plan your route on iPad, record your track on iPhone and check your waypoints on Apple Watch.", "Prepara il percorso su iPad, registra il tragitto con iPhone e consulta i waypoint su Apple Watch.", "Préparez votre itinéraire sur iPad, enregistrez votre parcours sur iPhone et consultez vos points de repère sur Apple Watch.", "Prepara a rota no iPad, regista o percurso no iPhone e consulta os teus waypoints no Apple Watch."],
+    ["Ver especificaciones", "View specifications", "Vedi le specifiche", "Voir les caractéristiques", "Ver especificações"],
+    ["Herramientas de la app", "App tools", "Strumenti dell’app", "Outils de l’app", "Ferramentas da app"],
     ["Saltar al contenido principal", "Skip to main content", "Salta al contenuto principale", "Aller au contenu principal", "Saltar para o conteudo principal"],
     ["Navegación principal", "Main navigation", "Navigazione principale", "Navigation principale", "Navegacao principal"],
     ["Centinela, inicio", "Centinela, home", "Centinela, home", "Centinela, accueil", "Centinela, inicio"],
@@ -957,6 +982,20 @@
 
     translateAttributes(language);
     translateTextNodes(language);
+  }
+
+  // Keep the requested preview language when navigating between site pages.
+  const requestedLanguage = new URLSearchParams(location.search).get("lang");
+  if (Object.hasOwn(localeMap, requestedLanguage)) {
+    document.addEventListener("DOMContentLoaded", () => {
+      for (const link of document.querySelectorAll("a[href]")) {
+        if (link.getAttribute("href").startsWith("#")) continue;
+        const target = new URL(link.href);
+        if (target.origin !== location.origin || !target.pathname.endsWith(".html")) continue;
+        if (!target.searchParams.has("lang")) target.searchParams.set("lang", requestedLanguage);
+        link.href = target.href;
+      }
+    });
   }
 
   let currentLanguage = detectLanguage();

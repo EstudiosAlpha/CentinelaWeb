@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f7f5ef" />
+  <meta name="theme-color" content="#f7f8f3" />
   <title>Noticias | Centinela: Navegación Táctica</title>
   <meta name="description" content="Novedades, actualizaciones y anuncios de Centinela: Navegación Táctica." />
   <meta property="og:title" content="Noticias | Centinela: Navegación Táctica" />
@@ -13,6 +13,7 @@
   <link rel="icon" href="assets/images/centinela-app-icon.png" type="image/png" />
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="noticias/news.css" />
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
@@ -36,97 +37,295 @@
   </nav>
 </header>
   <main id="contenido">
-    <section class="spec-hero privacy-hero" aria-labelledby="page-title">
-  <canvas id="tactical-grid" class="tactical-grid" aria-hidden="true"></canvas>
-  <div class="hero-map" aria-hidden="true"></div>
-  <div class="scanline" aria-hidden="true"></div>
-  <div class="shell spec-hero-layout">
-    <p class="eyebrow">Noticias</p>
-    <h1 id="page-title">Novedades de Centinela</h1>
-    <p>Las últimas actualizaciones y anuncios, de lo más reciente a lo más antiguo.</p>
-  </div>
-</section>
-    <section class="section" style="padding-bottom:0">
+    <section class="news-cover" aria-labelledby="page-title">
       <div class="shell">
-        <p class="eyebrow" style="margin-bottom:0.4rem">Recibe las noticias también en</p>
-        <div class="social-links">
-      <a href="https://discord.gg/tJdQnWvt" target="_blank" rel="noopener" aria-label="Discord de Centinela"><img src="assets/icons/discord.svg" alt="Discord" /></a>
-    </div>
+        <p class="news-kicker"><span lang="es" data-lang-block="es">Notas de versión</span>
+<span lang="en" data-lang-block="en" hidden>Release notes</span>
+<span lang="it" data-lang-block="it" hidden>Note di versione</span>
+<span lang="fr" data-lang-block="fr" hidden>Notes de version</span>
+<span lang="pt" data-lang-block="pt" hidden>Notas de versão</span></p>
+        <h1 id="page-title">Novedades de Centinela</h1>
+        <article class="news-feature spec-card">
+          <div class="feature-copy">
+            <p class="news-meta"><span>Centinela 2.6</span><time datetime="2026-12-06"><span lang="es" data-lang-block="es">6 de diciembre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>December 6, 2026</span>
+<span lang="it" data-lang-block="it" hidden>6 dicembre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>6 décembre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>6 de dezembro de 2026</span></time></p>
+            <h2><a href="noticias/2026-12-06-centinela-2-6.html"><span lang="es" data-lang-block="es">Qué se ve desde un punto del mapa</span>
+<span lang="en" data-lang-block="en" hidden>What you can see from a point on the map</span>
+<span lang="it" data-lang-block="it" hidden>Che cosa si vede da un punto della mappa</span>
+<span lang="fr" data-lang-block="fr" hidden>Le relief visible depuis un point de la carte</span>
+<span lang="pt" data-lang-block="pt" hidden>O que se vê a partir de um ponto no mapa</span></a></h2>
+            <p class="news-excerpt"><span lang="es" data-lang-block="es">Vistas ocultas estima qué partes del relieve se ven desde el lugar que elijas.</span>
+<span lang="en" data-lang-block="en" hidden>Hidden Views estimates which parts of the landscape are visible from a location you choose.</span>
+<span lang="it" data-lang-block="it" hidden>Lo strumento di visibilità stima quali parti del rilievo si vedono dal punto scelto.</span>
+<span lang="fr" data-lang-block="fr" hidden>Le nouvel outil estime les parties du relief visibles depuis le point choisi.</span>
+<span lang="pt" data-lang-block="pt" hidden>A nova ferramenta estima que partes do relevo são visíveis a partir do local escolhido.</span></p>
+            <a class="button button-primary" href="noticias/2026-12-06-centinela-2-6.html">Leer noticia</a>
+          </div>
+          <div class="news-cover-image" aria-hidden="true"></div>
+        </article>
       </div>
     </section>
-    <section class="section privacy-content">
-      <div class="shell privacy-layout">
-        <article class="spec-card privacy-card">
-  <p class="eyebrow">17 de agosto de 2026</p>
-  <h2><a href="noticias/2026-08-17-213400.html" style="text-decoration:none">Centinela 1.6</a></h2>
-  <p data-lang-block="es">Esta actualización añade la descarga de mapas offline y mejora la integración con Meshtastic. ➕Añadido ▶️Descarga de mapas offline: selector rectangular sobre el mapa para acotar la zona, con fuent…</p>
-  <p data-lang-block="en" hidden>This update adds offline map downloads and improves the Meshtastic integration. ➕Added ▶️Offline map download: rectangular selector on the map to bound the area, with IGN Topographic, IGN Base, and…</p>
-  <p data-lang-block="it" hidden>Questo aggiornamento aggiunge il download delle mappe offline e migliora l'integrazione con Meshtastic. ➕Aggiunto ▶️Download di mappe offline: selettore rettangolare sulla mappa per delimitare l'ar…</p>
-  <p data-lang-block="fr" hidden>Cette mise a jour ajoute le telechargement de cartes hors ligne et ameliore l'integration avec Meshtastic. ➕Ajoute ▶️Telechargement de cartes hors ligne : selecteur rectangulaire sur la carte pour…</p>
-  <p data-lang-block="pt" hidden>Esta atualizacao adiciona a transferencia de mapas offline e melhora a integracao com o Meshtastic. ➕Adicionado ▶️Transferencia de mapas offline: seletor retangular sobre o mapa para delimitar a zo…</p>
-  <p><a class="button button-secondary" href="noticias/2026-08-17-213400.html">Leer noticia</a></p>
-</article>
-<article class="spec-card privacy-card">
-  <p class="eyebrow">3 de agosto de 2026</p>
-  <h2><a href="noticias/2026-08-03-142900.html" style="text-decoration:none">Centinela 1.5</a></h2>
-  <p data-lang-block="es">Esta actualización ajusta el ciclo de ubicación, mejora la importación y exportación de waypoints y corrige cómo se interpretan las rutas KML con puntos auxiliares. 🔄Mejorado ▶️Ubicación: la app so…</p>
-  <p data-lang-block="en" hidden>This update refines the location cycle, improves waypoint import and export, and fixes how KML routes with auxiliary points are interpreted. 🔄Improved ▶️Location: the app only shares location durin…</p>
-  <p data-lang-block="it" hidden>Questo aggiornamento perfeziona il ciclo di posizione, migliora l'importazione e l'esportazione dei waypoint e corregge l'interpretazione delle rotte KML con punti ausiliari. 🔄Migliorato ▶️Posizion…</p>
-  <p data-lang-block="fr" hidden>Cette mise a jour affine le cycle de localisation, ameliore l'import et l'export des waypoints et corrige l'interpretation des itineraires KML comportant des points auxiliaires. 🔄Ameliore ▶️Positio…</p>
-  <p data-lang-block="pt" hidden>Esta atualizacao ajusta o ciclo de localizacao, melhora a importacao e exportacao de waypoints e corrige a forma como sao interpretadas as rotas KML com pontos auxiliares. 🔄Melhorado ▶️Posicao: a a…</p>
-  <p><a class="button button-secondary" href="noticias/2026-08-03-142900.html">Leer noticia</a></p>
-</article>
-<article class="spec-card privacy-card">
-  <p class="eyebrow">4 de julio de 2026</p>
-  <h2><a href="noticias/2026-07-04-085439.html" style="text-decoration:none">Centinela 1.4</a></h2>
-  <p data-lang-block="es">➕Añadido ▶️Herramienta Geozonas: crea alertas a partir de zonas dibujadas, activa avisos de entrada y salida, filtra objetivos entre usuarios TAK, enemigos o ambos y consulta el historial de cruces…</p>
-  <p data-lang-block="en" hidden>➕Added ▶️Geofence tool: create alerts from drawn areas, enable entry and exit notifications, filter targets between TAK users, enemies, or both, and review the crossing history. ▶️Geofence alerts: …</p>
-  <p data-lang-block="it" hidden>➕Aggiunto ▶️Strumento Geozone: crea avvisi a partire da aree disegnate, attiva le notifiche di ingresso e uscita, filtra gli obiettivi tra utenti TAK, nemici o entrambi e consulta lo storico degli …</p>
-  <p data-lang-block="fr" hidden>➕Ajoute ▶️Outil Geozones : creez des alertes a partir de zones dessinees, activez les notifications d'entree et de sortie, filtrez les objectifs entre utilisateurs TAK, ennemis ou les deux, et cons…</p>
-  <p data-lang-block="pt" hidden>➕Adicionado ▶️Ferramenta Geozonas: crie alertas a partir de zonas desenhadas, ative avisos de entrada e saida, filtre objetivos entre utilizadores TAK, inimigos ou ambos e consulte o historico de c…</p>
-  <p><a class="button button-secondary" href="noticias/2026-07-04-085439.html">Leer noticia</a></p>
-</article>
-<article class="spec-card privacy-card">
-  <p class="eyebrow">2 de julio de 2026</p>
-  <h2><a href="noticias/2026-07-02-090328.html" style="text-decoration:none">Centinela 1.3</a></h2>
-  <p data-lang-block="es">Esta actualización añade la búsqueda de direcciones y lugares, una nueva herramienta para georreferenciar imágenes y documentos, y mejora la experiencia en modo oscuro. ➕Añadido ▶️Herramienta Ir: b…</p>
-  <p data-lang-block="en" hidden>This update adds address and place search, a new image georeferencing tool, and improves the dark mode experience. ➕Added ▶️Go tool: search for an address or place, automatically center the map on …</p>
-  <p data-lang-block="it" hidden>Questo aggiornamento aggiunge la ricerca di indirizzi e luoghi, un nuovo strumento per georeferenziare immagini e documenti e migliora l'esperienza in modalita scura. ➕Aggiunto ▶️Strumento Vai: cer…</p>
-  <p data-lang-block="fr" hidden>Cette mise a jour ajoute la recherche d'adresses et de lieux, un nouvel outil pour georeferencer des images et des documents, et ameliore l'experience en mode sombre. ➕Ajoute ▶️Outil Aller : recher…</p>
-  <p data-lang-block="pt" hidden>Esta atualizacao adiciona a procura de moradas e locais, uma nova ferramenta para georreferenciar imagens e documentos, e melhora a experiencia em modo escuro. ➕Adicionado ▶️Ferramenta Ir: procure …</p>
-  <p><a class="button button-secondary" href="noticias/2026-07-02-090328.html">Leer noticia</a></p>
-</article>
-<article class="spec-card privacy-card">
-  <p class="eyebrow">26 de junio de 2026</p>
-  <h2><a href="noticias/2026-06-26-174635.html" style="text-decoration:none">Centinela 1.2</a></h2>
-  <p data-lang-block="es">Tercera versión de Centinela. Esta actualización añade la conexión con Meshtastic, completa el editor de figuras de dibujo y mejora la robustez de la conexión TAK. ➕Añadido ▶️Conexión con Meshtasti…</p>
-  <p data-lang-block="en" hidden>Third release of Centinela. This update adds Meshtastic connectivity, completes the drawing shape editor, and improves the reliability of TAK connections. ➕Added ▶️Meshtastic connectivity: import t…</p>
-  <p data-lang-block="it" hidden>Terza versione di Centinela. Questo aggiornamento aggiunge la connessione con Meshtastic, completa l'editor delle figure di disegno e migliora la robustezza della connessione TAK. ➕Aggiunto ▶️Conne…</p>
-  <p data-lang-block="fr" hidden>Troisieme version de Centinela. Cette mise a jour ajoute la connexion avec Meshtastic, complete l'editeur de figures de dessin et ameliore la robustesse de la connexion TAK. ➕Ajoute ▶️Connexion Mes…</p>
-  <p data-lang-block="pt" hidden>Terceira versao do Centinela. Esta atualizacao adiciona a ligacao com o Meshtastic, completa o editor de figuras de desenho e melhora a robustez da ligacao TAK. ➕Adicionado ▶️Ligacao com o Meshtast…</p>
-  <p><a class="button button-secondary" href="noticias/2026-06-26-174635.html">Leer noticia</a></p>
-</article>
-<article class="spec-card privacy-card">
-  <p class="eyebrow">24 de junio de 2026</p>
-  <h2><a href="noticias/2026-06-24-032926.html" style="text-decoration:none">Centinela 1.1</a></h2>
-  <p data-lang-block="es">Segunda versión de Centinela. Esta actualización añade nuevos idiomas, permite abrir archivos de mapas, rutas y waypoints directamente desde iPhone, mejora la compatibilidad con servidores TAK ofic…</p>
-  <p data-lang-block="en" hidden>Second release of Centinela. This update adds new languages, enables direct opening of map, route, and waypoint files from iPhone, improves compatibility with official TAK servers, and fixes the Ap…</p>
-  <p data-lang-block="it" hidden>Seconda versione di Centinela. Questo aggiornamento aggiunge nuove lingue, consente di aprire file di mappe, rotte e waypoint direttamente da iPhone, migliora la compatibilita con i server TAK uffi…</p>
-  <p data-lang-block="fr" hidden>Deuxieme version de Centinela. Cette mise a jour ajoute de nouvelles langues, permet d'ouvrir des fichiers de cartes, d'itineraires et de waypoints directement depuis l'iPhone, ameliore la compatib…</p>
-  <p data-lang-block="pt" hidden>Segunda versao do Centinela. Esta atualizacao adiciona novos idiomas, permite abrir ficheiros de mapas, rotas e waypoints diretamente a partir do iPhone, melhora a compatibilidade com servidores TA…</p>
-  <p><a class="button button-secondary" href="noticias/2026-06-24-032926.html">Leer noticia</a></p>
-</article>
-<article class="spec-card privacy-card">
-  <p class="eyebrow">21 de junio de 2026</p>
-  <h2><a href="noticias/2026-06-21-105022.html" style="text-decoration:none">Centinela 1.0</a></h2>
-  <p data-lang-block="es">Primera versión pública de Centinela, cliente de navegación táctica para iPhone, iPad y Apple Watch (TAK / Cursor-on-Target). ➕Añadido ▶️Mapa táctico con posición GPS en directo, rumbo/brújula y po…</p>
-  <p data-lang-block="en" hidden>First public release of Centinela, a tactical navigation client for iPhone, iPad, and Apple Watch (TAK / Cursor-on-Target). ➕ Added ▶️ Tactical map with live GPS position, heading/compass, and manu…</p>
-  <p data-lang-block="it" hidden>Prima versione pubblica di Centinela, client di navigazione tattica per iPhone, iPad e Apple Watch (TAK / Cursor-on-Target). ➕Aggiunto ▶️Mappa tattica con posizione GPS in diretta, rotta/bussola e …</p>
-  <p data-lang-block="fr" hidden>Premiere version publique de Centinela, client de navigation tactique pour iPhone, iPad et Apple Watch (TAK / Cursor-on-Target). ➕Ajoute ▶️Carte tactique avec position GPS en direct, cap/boussole e…</p>
-  <p data-lang-block="pt" hidden>Primeira versao publica do Centinela, cliente de navegacao tatica para iPhone, iPad e Apple Watch (TAK / Cursor-on-Target). ➕Adicionado ▶️Mapa tatico com posicao GPS em direto, rumo/bussola e posic…</p>
-  <p><a class="button button-secondary" href="noticias/2026-06-21-105022.html">Leer noticia</a></p>
-</article>
-      </div>
+    <section class="shell news-releases" aria-labelledby="previous-title">
+      <h2 id="previous-title"><span lang="es" data-lang-block="es">Versiones anteriores</span>
+<span lang="en" data-lang-block="en" hidden>Previous releases</span>
+<span lang="it" data-lang-block="it" hidden>Versioni precedenti</span>
+<span lang="fr" data-lang-block="fr" hidden>Versions précédentes</span>
+<span lang="pt" data-lang-block="pt" hidden>Versões anteriores</span></h2>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 2.5</span><time datetime="2026-11-22"><span lang="es" data-lang-block="es">22 de noviembre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>November 22, 2026</span>
+<span lang="it" data-lang-block="it" hidden>22 novembre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>22 novembre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>22 de novembro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-11-22-centinela-2-5.html"><span lang="es" data-lang-block="es">Ortofotos más fluidas y más mapas GeoTIFF</span>
+<span lang="en" data-lang-block="en" hidden>Smoother orthophotos and broader GeoTIFF support</span>
+<span lang="it" data-lang-block="it" hidden>Ortofoto più fluide e più mappe GeoTIFF</span>
+<span lang="fr" data-lang-block="fr" hidden>Des orthophotos plus fluides et davantage de cartes GeoTIFF</span>
+<span lang="pt" data-lang-block="pt" hidden>Ortofotos mais fluidas e mais mapas GeoTIFF</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">Centinela abre ortofotos de gran tamaño por teselas. Al acercarte, carga el detalle de la zona que estás consultando.</span>
+<span lang="en" data-lang-block="en" hidden>Centinela reads large orthophotos in tiles, loading the detail for the area you zoom in on.</span>
+<span lang="it" data-lang-block="it" hidden>Centinela legge le ortofoto di grandi dimensioni a tasselli, caricando i dettagli dell’area che ingrandisci.</span>
+<span lang="fr" data-lang-block="fr" hidden>Centinela lit les grandes orthophotos par tuiles et charge les détails de la zone sur laquelle vous zoomez.</span>
+<span lang="pt" data-lang-block="pt" hidden>O Centinela lê ortofotos de grandes dimensões por mosaicos, carregando o detalhe da zona que está a ampliar.</span></p>
+        </div>
+        <img class="news-thumb" src="assets/images/news-raster.webp" loading="lazy" alt="" />
+      </article>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 2.4</span><time datetime="2026-11-01"><span lang="es" data-lang-block="es">1 de noviembre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>November 1, 2026</span>
+<span lang="it" data-lang-block="it" hidden>1 novembre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>1er novembre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>1 de novembro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-11-01-centinela-2-4.html"><span lang="es" data-lang-block="es">Los mapas se preparan en segundo plano</span>
+<span lang="en" data-lang-block="en" hidden>Offline maps load in the background</span>
+<span lang="it" data-lang-block="it" hidden>Le mappe si preparano in background</span>
+<span lang="fr" data-lang-block="fr" hidden>Les cartes se préparent en arrière-plan</span>
+<span lang="pt" data-lang-block="pt" hidden>Os mapas são preparados em segundo plano</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">Puedes seguir moviéndote por el mapa mientras Centinela prepara la cartografía sin conexión.</span>
+<span lang="en" data-lang-block="en" hidden>You can keep exploring the map while Centinela prepares offline maps.</span>
+<span lang="it" data-lang-block="it" hidden>Puoi continuare a esplorare la mappa mentre Centinela prepara le carte offline.</span>
+<span lang="fr" data-lang-block="fr" hidden>Vous pouvez continuer à parcourir la carte pendant que Centinela prépare les cartes hors ligne.</span>
+<span lang="pt" data-lang-block="pt" hidden>Pode continuar a explorar o mapa enquanto o Centinela prepara a cartografia sem ligação.</span></p>
+        </div>
+        <img class="news-thumb" src="assets/images/news-layers.webp" loading="lazy" alt="" />
+      </article>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 2.3</span><time datetime="2026-10-31"><span lang="es" data-lang-block="es">31 de octubre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>October 31, 2026</span>
+<span lang="it" data-lang-block="it" hidden>31 ottobre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>31 octobre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>31 de outubro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-10-31-centinela-2-3.html"><span lang="es" data-lang-block="es">Distancia y rumbo a un punto</span>
+<span lang="en" data-lang-block="en" hidden>Distance and bearing to a point</span>
+<span lang="it" data-lang-block="it" hidden>Distanza e direzione verso un punto</span>
+<span lang="fr" data-lang-block="fr" hidden>Distance et relèvement vers un point</span>
+<span lang="pt" data-lang-block="pt" hidden>Distância e rumo até um ponto</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">Al seleccionar un punto del mapa puedes consultar la distancia y el rumbo desde tu posición.</span>
+<span lang="en" data-lang-block="en" hidden>Select a point on the map to see its distance and bearing from your position.</span>
+<span lang="it" data-lang-block="it" hidden>Seleziona un punto sulla mappa per consultarne la distanza e la direzione rispetto alla tua posizione.</span>
+<span lang="fr" data-lang-block="fr" hidden>Sélectionnez un point sur la carte pour connaître sa distance et son relèvement depuis votre position.</span>
+<span lang="pt" data-lang-block="pt" hidden>Ao selecionar um ponto no mapa, pode consultar a distância e o rumo a partir da sua posição.</span></p>
+        </div>
+
+      </article>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 2.2</span><time datetime="2026-10-25"><span lang="es" data-lang-block="es">25 de octubre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>October 25, 2026</span>
+<span lang="it" data-lang-block="it" hidden>25 ottobre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>25 octobre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>25 de outubro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-10-25-centinela-2-2.html"><span lang="es" data-lang-block="es">Anillos de distancia en el mapa</span>
+<span lang="en" data-lang-block="en" hidden>Distance rings on the map</span>
+<span lang="it" data-lang-block="it" hidden>Anelli di distanza sulla mappa</span>
+<span lang="fr" data-lang-block="fr" hidden>Des anneaux de distance sur la carte</span>
+<span lang="pt" data-lang-block="pt" hidden>Anéis de distância no mapa</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">Los nuevos sectores muestran anillos que acompañan tu posición al desplazarte.</span>
+<span lang="en" data-lang-block="en" hidden>New sectors display distance rings that move with your position.</span>
+<span lang="it" data-lang-block="it" hidden>I nuovi settori mostrano anelli di distanza che seguono la tua posizione mentre ti muovi.</span>
+<span lang="fr" data-lang-block="fr" hidden>Les nouveaux secteurs affichent des anneaux de distance qui suivent vos déplacements.</span>
+<span lang="pt" data-lang-block="pt" hidden>Os novos setores mostram anéis de distância que acompanham a sua posição.</span></p>
+        </div>
+
+      </article>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 2.1</span><time datetime="2026-10-12"><span lang="es" data-lang-block="es">12 de octubre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>October 12, 2026</span>
+<span lang="it" data-lang-block="it" hidden>12 ottobre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>12 octobre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>12 de outubro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-10-12-centinela-2-1.html"><span lang="es" data-lang-block="es">Cartografía sin conexión desde un ZIP</span>
+<span lang="en" data-lang-block="en" hidden>Offline maps from a ZIP file</span>
+<span lang="it" data-lang-block="it" hidden>Cartografia offline da un file ZIP</span>
+<span lang="fr" data-lang-block="fr" hidden>Des cartes hors ligne depuis un fichier ZIP</span>
+<span lang="pt" data-lang-block="pt" hidden>Cartografia sem ligação a partir de um ZIP</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">Centinela reconoce mapas incluidos en paquetes de datos y archivos ZIP.</span>
+<span lang="en" data-lang-block="en" hidden>Centinela recognises maps inside data packages and ZIP files.</span>
+<span lang="it" data-lang-block="it" hidden>Centinela riconosce le mappe incluse nei pacchetti di dati e nei file ZIP.</span>
+<span lang="fr" data-lang-block="fr" hidden>Centinela reconnaît les cartes contenues dans les paquets de données et les fichiers ZIP.</span>
+<span lang="pt" data-lang-block="pt" hidden>O Centinela reconhece mapas incluídos em pacotes de dados e ficheiros ZIP.</span></p>
+        </div>
+
+      </article>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 2.0</span><time datetime="2026-10-05"><span lang="es" data-lang-block="es">5 de octubre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>October 5, 2026</span>
+<span lang="it" data-lang-block="it" hidden>5 ottobre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>5 octobre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>5 de outubro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-10-05-centinela-2-0.html"><span lang="es" data-lang-block="es">Dibujo a mano alzada en el mapa</span>
+<span lang="en" data-lang-block="en" hidden>Freehand drawing on the map</span>
+<span lang="it" data-lang-block="it" hidden>Disegno a mano libera sulla mappa</span>
+<span lang="fr" data-lang-block="fr" hidden>Des dessins à main levée sur la carte</span>
+<span lang="pt" data-lang-block="pt" hidden>Desenho à mão livre no mapa</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">Centinela incorpora dibujos con varios trazos que también se ven en el Apple Watch.</span>
+<span lang="en" data-lang-block="en" hidden>Centinela introduces drawings with multiple strokes that also appear on your Apple Watch.</span>
+<span lang="it" data-lang-block="it" hidden>Centinela introduce i disegni a più tratti, visibili anche su Apple Watch.</span>
+<span lang="fr" data-lang-block="fr" hidden>Centinela permet de dessiner en plusieurs traits et de retrouver le dessin sur l’Apple Watch.</span>
+<span lang="pt" data-lang-block="pt" hidden>O Centinela permite criar desenhos com vários traços, também visíveis no Apple Watch.</span></p>
+        </div>
+
+      </article>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 1.9</span><time datetime="2026-09-29"><span lang="es" data-lang-block="es">29 de septiembre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>September 29, 2026</span>
+<span lang="it" data-lang-block="it" hidden>29 settembre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>29 septembre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>29 de setembro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-09-29-centinela-1-9.html"><span lang="es" data-lang-block="es">Puntos de paso desde KML y KMZ</span>
+<span lang="en" data-lang-block="en" hidden>Waypoints from KML and KMZ files</span>
+<span lang="it" data-lang-block="it" hidden>Waypoint da file KML e KMZ</span>
+<span lang="fr" data-lang-block="fr" hidden>Des points de passage issus de fichiers KML et KMZ</span>
+<span lang="pt" data-lang-block="pt" hidden>Pontos de passagem a partir de KML e KMZ</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">Las colecciones de puntos mantienen sus nombres, descripciones y altitudes al importarse desde KML o KMZ.</span>
+<span lang="en" data-lang-block="en" hidden>Waypoint collections keep their names, descriptions and elevations when imported from KML or KMZ.</span>
+<span lang="it" data-lang-block="it" hidden>Le raccolte di punti conservano nomi, descrizioni e quote durante l’importazione da KML o KMZ.</span>
+<span lang="fr" data-lang-block="fr" hidden>À l’importation d’un KML ou d’un KMZ, les collections de points conservent leurs noms, descriptions et altitudes.</span>
+<span lang="pt" data-lang-block="pt" hidden>As coleções de pontos conservam nomes, descrições e altitudes ao serem importadas de KML ou KMZ.</span></p>
+        </div>
+
+      </article>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 1.8</span><time datetime="2026-09-27"><span lang="es" data-lang-block="es">27 de septiembre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>September 27, 2026</span>
+<span lang="it" data-lang-block="it" hidden>27 settembre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>27 septembre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>27 de setembro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-09-27-centinela-1-8.html"><span lang="es" data-lang-block="es">Transparencia para cada mapa</span>
+<span lang="en" data-lang-block="en" hidden>Transparency for each map</span>
+<span lang="it" data-lang-block="it" hidden>Trasparenza per ogni mappa</span>
+<span lang="fr" data-lang-block="fr" hidden>La transparence de chaque carte</span>
+<span lang="pt" data-lang-block="pt" hidden>Transparência para cada mapa</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">Puedes ajustar la transparencia de un mapa sin conexión mientras ves cómo encaja sobre el mapa base.</span>
+<span lang="en" data-lang-block="en" hidden>Adjust an offline map’s transparency and see how it aligns with the base map.</span>
+<span lang="it" data-lang-block="it" hidden>Regola la trasparenza di una mappa offline mentre osservi come si sovrappone alla mappa di base.</span>
+<span lang="fr" data-lang-block="fr" hidden>Réglez la transparence d’une carte hors ligne en observant sa superposition avec le fond de carte.</span>
+<span lang="pt" data-lang-block="pt" hidden>Ajuste a transparência de um mapa sem ligação enquanto vê como se sobrepõe ao mapa base.</span></p>
+        </div>
+
+      </article>
+      <article class="spec-card news-entry">
+        <p class="news-meta"><span>Centinela 1.7</span><time datetime="2026-09-15"><span lang="es" data-lang-block="es">15 de septiembre de 2026</span>
+<span lang="en" data-lang-block="en" hidden>September 15, 2026</span>
+<span lang="it" data-lang-block="it" hidden>15 settembre 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>15 septembre 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>15 de setembro de 2026</span></time></p>
+        <div>
+          <h3><a href="noticias/2026-09-15-centinela-1-7.html"><span lang="es" data-lang-block="es">Edición de rutas punto a punto</span>
+<span lang="en" data-lang-block="en" hidden>Point-by-point route editing</span>
+<span lang="it" data-lang-block="it" hidden>Modifica dei percorsi punto per punto</span>
+<span lang="fr" data-lang-block="fr" hidden>La modification des itinéraires point par point</span>
+<span lang="pt" data-lang-block="pt" hidden>Edição de percursos ponto a ponto</span></a></h3>
+          <p class="news-excerpt"><span lang="es" data-lang-block="es">El editor permite mover, añadir o eliminar puntos de una ruta con una vista previa sobre el mapa.</span>
+<span lang="en" data-lang-block="en" hidden>Move, add or delete points along a route and preview the changes on the map.</span>
+<span lang="it" data-lang-block="it" hidden>L’editor permette di spostare, aggiungere o eliminare punti di un percorso con un’anteprima sulla mappa.</span>
+<span lang="fr" data-lang-block="fr" hidden>Déplacez, ajoutez ou supprimez les points d’un itinéraire en visualisant les changements sur la carte.</span>
+<span lang="pt" data-lang-block="pt" hidden>O editor permite mover, adicionar ou eliminar pontos de um percurso com uma pré-visualização no mapa.</span></p>
+        </div>
+
+      </article>
+    </section>
+    <section class="shell news-archive" aria-labelledby="archive-title">
+      <h2 id="archive-title"><span lang="es" data-lang-block="es">Archivo de noticias</span>
+<span lang="en" data-lang-block="en" hidden>News archive</span>
+<span lang="it" data-lang-block="it" hidden>Archivio delle notizie</span>
+<span lang="fr" data-lang-block="fr" hidden>Archives des actualités</span>
+<span lang="pt" data-lang-block="pt" hidden>Arquivo de notícias</span></h2>
+      <ul>
+          <li><span>Centinela 1.6</span><a href="noticias/2026-08-17-213400.html"><span lang="es" data-lang-block="es">Descarga de mapas sin conexión</span>
+<span lang="en" data-lang-block="en" hidden>Offline map downloads</span>
+<span lang="it" data-lang-block="it" hidden>Download delle mappe offline</span>
+<span lang="fr" data-lang-block="fr" hidden>Téléchargement de cartes hors ligne</span>
+<span lang="pt" data-lang-block="pt" hidden>Transferência de mapas sem ligação</span></a><time datetime="2026-08-17"><span lang="es" data-lang-block="es">17 de agosto de 2026</span>
+<span lang="en" data-lang-block="en" hidden>August 17, 2026</span>
+<span lang="it" data-lang-block="it" hidden>17 agosto 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>17 août 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>17 de agosto de 2026</span></time></li>
+          <li><span>Centinela 1.5</span><a href="noticias/2026-08-03-142900.html"><span lang="es" data-lang-block="es">Mejoras en rutas KML y puntos GPX</span>
+<span lang="en" data-lang-block="en" hidden>Improvements to KML routes and GPX waypoints</span>
+<span lang="it" data-lang-block="it" hidden>Migliorie ai percorsi KML e ai punti GPX</span>
+<span lang="fr" data-lang-block="fr" hidden>Amélioration des itinéraires KML et des points GPX</span>
+<span lang="pt" data-lang-block="pt" hidden>Melhorias nos percursos KML e nos pontos GPX</span></a><time datetime="2026-08-03"><span lang="es" data-lang-block="es">3 de agosto de 2026</span>
+<span lang="en" data-lang-block="en" hidden>August 3, 2026</span>
+<span lang="it" data-lang-block="it" hidden>3 agosto 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>3 août 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>3 de agosto de 2026</span></time></li>
+          <li><span>Centinela 1.4</span><a href="noticias/2026-07-04-085439.html"><span lang="es" data-lang-block="es">Geozonas y mapas georreferenciados</span>
+<span lang="en" data-lang-block="en" hidden>Geofences and georeferenced maps</span>
+<span lang="it" data-lang-block="it" hidden>Geozone e mappe georeferenziate</span>
+<span lang="fr" data-lang-block="fr" hidden>Géozones et cartes géoréférencées</span>
+<span lang="pt" data-lang-block="pt" hidden>Geozonas e mapas georreferenciados</span></a><time datetime="2026-07-04"><span lang="es" data-lang-block="es">4 de julio de 2026</span>
+<span lang="en" data-lang-block="en" hidden>July 4, 2026</span>
+<span lang="it" data-lang-block="it" hidden>4 luglio 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>4 juillet 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>4 de julho de 2026</span></time></li>
+          <li><span>Centinela 1.3</span><a href="noticias/2026-07-02-090328.html"><span lang="es" data-lang-block="es">Búsqueda de lugares y georreferenciación</span>
+<span lang="en" data-lang-block="en" hidden>Place search and georeferencing</span>
+<span lang="it" data-lang-block="it" hidden>Ricerca dei luoghi e georeferenziazione</span>
+<span lang="fr" data-lang-block="fr" hidden>Recherche de lieux et géoréférencement</span>
+<span lang="pt" data-lang-block="pt" hidden>Pesquisa de locais e georreferenciação</span></a><time datetime="2026-07-02"><span lang="es" data-lang-block="es">2 de julio de 2026</span>
+<span lang="en" data-lang-block="en" hidden>July 2, 2026</span>
+<span lang="it" data-lang-block="it" hidden>2 luglio 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>2 juillet 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>2 de julho de 2026</span></time></li>
+          <li><span>Centinela 1.2</span><a href="noticias/2026-06-26-174635.html"><span lang="es" data-lang-block="es">Edición de figuras sobre el mapa</span>
+<span lang="en" data-lang-block="en" hidden>Editing shapes on the map</span>
+<span lang="it" data-lang-block="it" hidden>Modifica delle figure sulla mappa</span>
+<span lang="fr" data-lang-block="fr" hidden>Modification des formes sur la carte</span>
+<span lang="pt" data-lang-block="pt" hidden>Edição de figuras no mapa</span></a><time datetime="2026-06-26"><span lang="es" data-lang-block="es">26 de junio de 2026</span>
+<span lang="en" data-lang-block="en" hidden>June 26, 2026</span>
+<span lang="it" data-lang-block="it" hidden>26 giugno 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>26 juin 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>26 de junho de 2026</span></time></li>
+          <li><span>Centinela 1.1</span><a href="noticias/2026-06-24-032926.html"><span lang="es" data-lang-block="es">Nuevos idiomas y apertura de archivos</span>
+<span lang="en" data-lang-block="en" hidden>New languages and file support</span>
+<span lang="it" data-lang-block="it" hidden>Nuove lingue e apertura dei file</span>
+<span lang="fr" data-lang-block="fr" hidden>Nouvelles langues et ouverture de fichiers</span>
+<span lang="pt" data-lang-block="pt" hidden>Novos idiomas e abertura de ficheiros</span></a><time datetime="2026-06-24"><span lang="es" data-lang-block="es">24 de junio de 2026</span>
+<span lang="en" data-lang-block="en" hidden>June 24, 2026</span>
+<span lang="it" data-lang-block="it" hidden>24 giugno 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>24 juin 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>24 de junho de 2026</span></time></li>
+          <li><span>Centinela 1.0</span><a href="noticias/2026-06-21-105022.html"><span lang="es" data-lang-block="es">Centinela llega a iPhone, iPad y Apple Watch</span>
+<span lang="en" data-lang-block="en" hidden>Centinela launches on iPhone, iPad and Apple Watch</span>
+<span lang="it" data-lang-block="it" hidden>Centinela arriva su iPhone, iPad e Apple Watch</span>
+<span lang="fr" data-lang-block="fr" hidden>Centinela arrive sur iPhone, iPad et Apple Watch</span>
+<span lang="pt" data-lang-block="pt" hidden>O Centinela chega ao iPhone, iPad e Apple Watch</span></a><time datetime="2026-06-21"><span lang="es" data-lang-block="es">21 de junio de 2026</span>
+<span lang="en" data-lang-block="en" hidden>June 21, 2026</span>
+<span lang="it" data-lang-block="it" hidden>21 giugno 2026</span>
+<span lang="fr" data-lang-block="fr" hidden>21 juin 2026</span>
+<span lang="pt" data-lang-block="pt" hidden>21 de junho de 2026</span></time></li>
+      </ul>
     </section>
   </main>
 <footer class="site-footer" id="contacto">

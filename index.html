@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f7f5ef" />
+    <meta name="theme-color" content="#f7f8f3" />
     <title>Centinela: Navegación Táctica | App iOS para iPhone e iPad</title>
     <meta
       name="description"
@@ -21,8 +21,11 @@
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="tutorials.css?v=20260919-official-2" />
+    <link rel="preload" as="image" href="assets/images/sierra.webp" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/instrument-serif-italic.woff2" />
+    <link rel="stylesheet" href="home.css" />
   </head>
-  <body>
+  <body class="home">
     <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
     <header class="site-header">
@@ -48,194 +51,90 @@
     </header>
 
     <main id="contenido">
-      <section class="hero" id="inicio" aria-labelledby="hero-title">
-        <canvas id="tactical-grid" class="tactical-grid" aria-hidden="true"></canvas>
-        <div class="hero-map" aria-hidden="true"></div>
-        <div class="scanline" aria-hidden="true"></div>
-        <div class="shell hero-layout">
-          <div class="hero-copy reveal">
-            <p class="eyebrow">App iOS de navegación táctica</p>
-            <h1 id="hero-title">Centinela: Navegación Táctica</h1>
-            <p class="hero-lead">
-              Navegación digital avanzada para operaciones, rutas, coordinación sobre el terreno
-              y conexión con el ecosistema TAK.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#herramientas">Ver herramientas</a>
-              <a class="button button-secondary" href="tutoriales.html">Ver tutoriales</a>
+      <section class="field-hero" id="inicio" aria-labelledby="hero-title">
+        <img class="field-photo" src="assets/images/sierra.webp" width="2000" height="834" fetchpriority="high" alt="" />
+        <div class="shell field-layout">
+          <div class="field-compass" aria-hidden="true">
+            <span>N</span>
+            <svg viewBox="0 0 100 100" focusable="false">
+              <g fill="none" stroke="currentColor">
+                <circle cx="50" cy="50" r="44" stroke-width=".65"/>
+                <circle cx="50" cy="50" r="39" pathLength="360" stroke-width="3" stroke-dasharray="1 9"/>
+                <path d="M50 10v7m40 33h-7M50 90v-7M10 50h7" stroke-width="1"/>
+              </g>
+              <g transform="rotate(26 50 50)">
+                <path fill="#d9ef9c" d="M50 24 56 50 44 50Z"/>
+                <path fill="#fff" opacity=".8" d="M44 50 56 50 50 76Z"/>
+              </g>
+              <circle cx="50" cy="50" r="2" fill="#172d24"/>
+            </svg>
+          </div>
+          <div class="field-copy">
+            <p class="field-kicker">Navegación táctica</p>
+            <h1 id="hero-title"><span>El terreno,</span> <em>en tu mano.</em></h1>
+            <p class="field-lead">Planifica rutas, marca waypoints y lleva tus mapas sin conexión con Centinela.</p>
+            <div class="field-actions">
+              <a class="field-button download-action" href="https://apps.apple.com/app/id6766572975"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 12.6c0-2 1.6-3 1.7-3.1-1-1.5-2.6-1.7-3.2-1.8-1.4-.2-2.7.9-3.4.9-.7 0-1.8-.9-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 7 1.2 9.2.7 1.1 1.6 2.3 2.8 2.3 1.1 0 1.6-.7 3-.7s1.8.7 3 .7S17.5 20.5 18.2 19.4c.9-1.2 1.3-2.5 1.3-2.6-.1 0-2.4-.9-2.4-4.2zM14.8 6.1c.6-.8 1.1-2 .9-3.1-1 .1-2.2.6-2.9 1.4-.7.7-1.2 1.9-1 3 1.1.1 2.2-.5 3-1.3z"/></svg><span>Descargar la app</span></a>
+              <a class="field-button demo-action" href="#tutoriales"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 5 11 7-11 7Z"/></svg><span>Probar la demo</span></a>
             </div>
           </div>
+          <div class="field-foot">
+            <div class="field-platforms"><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg> iPhone</span><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M18 11v2"/></svg> iPad</span><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="m8 6 1-4h6l1 4M8 18l1 4h6l1-4m3-8v4"/></svg> Apple Watch</span></div>
+            <a class="field-version" href="noticias/2026-12-06-centinela-2-6.html"><span>Última versión</span> <strong>2.6</strong></a>
+          </div>
+        </div>
+      </section>
 
-          <div class="hero-device reveal" aria-label="Vista de Centinela en iPhone">
-            <div class="iphone iphone-large">
-              <div class="iphone-screen screenshot-screen">
-                <video
-                  class="hero-video"
-                  muted
-                  playsinline
-                  autoplay
-                  preload="metadata"
-                  aria-label="Vídeo de la app Centinela"
-                >
-                  <source src="assets/videos/inicio.MP4" type="video/mp4" />
-                  Tu navegador no admite este vídeo.
-                </video>
-                <div class="screenshot-fallback">
-                  <span data-icon="video"></span>
-                  <strong>El vídeo no está disponible</strong>
-                  <small>Comprueba que el archivo assets/videos/inicio.MP4 existe o usa un navegador compatible.</small>
+      <section class="home-band news-band" id="noticias" aria-labelledby="news-title">
+        <div class="shell">
+          <div class="band-heading">
+            <div><p class="atlas-label">Diario de versiones</p><h2 id="news-title">Últimas novedades</h2></div>
+            <a class="underlink" href="noticias.html">Ver todas las noticias</a>
+          </div>
+          <div class="release-grid">
+            <article class="release-card">
+              <a class="release-link" href="noticias/2026-12-06-centinela-2-6.html">
+                <div class="release-image"><img src="assets/images/news-relief.webp" width="960" height="399" loading="lazy" alt="" /></div>
+                <div class="release-copy">
+                  <div class="release-meta"><span>Centinela 2.6</span><time datetime="2026-12-06">6 dic 2026</time></div>
+                  <h3>«Vistas ocultas» llega al mapa</h3>
+                  <p>Consulta qué parte del relieve es visible desde un punto y guarda la estimación en una capa KMZ.</p>
                 </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section intro" aria-labelledby="intro-title">
-        <div class="shell">
-          <div class="section-copy reveal">
-            <p class="eyebrow">Qué es Centinela</p>
-            <h2 id="intro-title">Mapa, coordinación y herramientas en una sola interfaz</h2>
-            <p>
-              Centinela es una app de navegación táctica para iPhone e iPad pensada para planificar,
-              visualizar y coordinar información sobre mapas digitales. Permite trabajar con rutas,
-              waypoints, capas, contactos, misiones y paquetes de datos desde una interfaz directa,
-              preparada para conectarse con flujos del ecosistema TAK cuando la operación lo requiera.
-            </p>
-            <a
-              class="app-store-badge"
-              href="https://apps.apple.com/us/app/centinela-navegaci%C3%B3n-t%C3%A1ctica/id6766572975"
-              target="_blank"
-              rel="noopener"
-              aria-label="Descargar Centinela en el App Store"
-            >
-              <img src="assets/badges/app-store-es.svg" alt="Consíguelo en el App Store" />
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section tools" id="herramientas" aria-labelledby="tools-title">
-        <div class="shell">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Herramientas</p>
-            <h2 id="tools-title">Las funciones principales de la app</h2>
-          </div>
-
-          <div class="tool-grid">
-            <article class="tool-card reveal">
-              <span data-icon="map"></span>
-              <h3>Mapas</h3>
-              <p>Visualiza y trabaja sobre mapas digitales adaptados a la navegación táctica.</p>
+              </a>
             </article>
-            <article class="tool-card reveal">
-              <span data-icon="waypoint"></span>
-              <h3>Ir</h3>
-              <p>Busca direcciones o lugares, centra el mapa en el resultado y resalta la zona encontrada.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="sync"></span>
-              <h3>TAK</h3>
-              <p>Conecta la app con servidores TAK, red local CoT y paquetes Meshtastic compatibles.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="layers"></span>
-              <h3>Capas</h3>
-              <p>Activa o desactiva información adicional sobre el terreno según tus necesidades.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="map"></span>
-              <h3>Georreferenciar</h3>
-              <p>Superpone imágenes o PDF sobre el mapa, ajusta sus esquinas y guárdalos como KMZ.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="draw"></span>
-              <h3>Geozonas</h3>
-              <p>Crea geozonas sobre el mapa, define perímetros operativos y consulta avisos al entrar o salir.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="record"></span>
-              <h3>Grabar</h3>
-              <p>Registra tus desplazamientos y guarda recorridos para analizarlos o repetirlos.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="routes"></span>
-              <h3>Rutas</h3>
-              <p>Planifica trazados y referencias para moverte con mayor control.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="waypoint"></span>
-              <h3>Waypoints</h3>
-              <p>Marca puntos clave sobre el mapa para navegación, referencia o coordinación.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="draw"></span>
-              <h3>Dibujar</h3>
-              <p>Traza líneas, zonas, símbolos o anotaciones directamente sobre el mapa.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="measure"></span>
-              <h3>Medir</h3>
-              <p>Calcula distancias y referencias de forma rápida sobre el terreno.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="video"></span>
-              <h3>Video</h3>
-              <p>Accede a funciones de vídeo para mejorar la observación y el seguimiento.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="sync"></span>
-              <h3>Misiones Sync</h3>
-              <p>Mantén la información de misión alineada entre usuarios y dispositivos.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="contacts"></span>
-              <h3>Contactos</h3>
-              <p>Gestiona contactos y elementos conectados dentro del entorno de navegación.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="chat"></span>
-              <h3>Chat</h3>
-              <p>Comunica información relevante entre usuarios durante la operación.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="package"></span>
-              <h3>Paquete Datos</h3>
-              <p>Prepara y comparte conjuntos de información táctica de forma estructurada, incluyendo flujos compatibles con TAK.</p>
-            </article>
-            <article class="tool-card reveal">
-              <span data-icon="medevac"></span>
-              <h3>MEDEVAC</h3>
-              <p>Formulario rápido para evacuación médica y transmisión de información crítica.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section tutorials" id="tutoriales" aria-labelledby="tutorials-title">
-        <div class="shell">
-          <div class="section-heading reveal">
-            <p class="eyebrow">TUTORIALES INTERACTIVOS</p>
-            <h2 id="tutorials-title">Las herramientas de Centinela.</h2>
-            <p>
-              Elige una herramienta y úsala paso a paso, como en la app.
-            </p>
-          </div>
-
-          <div class="tutorial-layout">
-            <div class="tutorial-player reveal">
-              <div class="demo-mode"><span aria-hidden="true"></span>Demo interactiva · iPhone</div>
-              <div class="iphone tutorial-phone" aria-label="Demo interactiva de Centinela">
-                <div class="iphone-screen tutorial-screen" id="tutorial-preview">
-                  <noscript>Activa JavaScript para probar las herramientas de Centinela.</noscript>
+            <article class="release-card">
+              <a class="release-link" href="noticias/2026-11-22-centinela-2-5.html">
+                <div class="release-image"><img src="assets/images/news-raster.webp" width="960" height="399" loading="lazy" alt="" /></div>
+                <div class="release-copy">
+                  <div class="release-meta"><span>Centinela 2.5</span><time datetime="2026-11-22">22 nov 2026</time></div>
+                  <h3>Ortofotos más fluidas</h3>
+                  <p>Recorre imágenes de gran tamaño con mayor fluidez y abre mapas MBTiles desde Archivos.</p>
                 </div>
-              </div>
-              <div id="tutorial-guide" class="demo-guide"></div>
-            </div>
+              </a>
+            </article>
+            <article class="release-card">
+              <a class="release-link" href="noticias/2026-11-01-centinela-2-4.html">
+                <div class="release-image"><img src="assets/images/news-layers.webp" width="960" height="399" loading="lazy" alt="" /></div>
+                <div class="release-copy">
+                  <div class="release-meta"><span>Centinela 2.4</span><time datetime="2026-11-01">1 nov 2026</time></div>
+                  <h3>Mapas en segundo plano</h3>
+                  <p>Sigue recorriendo el mapa mientras se prepara la cartografía sin conexión.</p>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
 
+      <section class="home-band studio-band" id="tutoriales" aria-labelledby="tutorials-title">
+        <div class="shell studio-layout">
+          <div class="studio-copy">
+            <p class="atlas-label">Tutoriales interactivos</p>
+            <h2 id="tutorials-title">Prueba Centinela</h2>
+            <p class="band-intro">Elige una herramienta y úsala paso a paso, como en la app.</p>
             <div class="tutorial-list">
               <button
-                class="tutorial-card reveal"
+                class="tutorial-card"
                 type="button"
                 aria-pressed="false"
                 data-title="Waypoints"
@@ -245,11 +144,10 @@
                 <span data-icon="waypoint"></span>
                 <strong>Waypoints</strong>
                 <small>Puntos, listas e iconos personalizados.</small>
-                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
 
               <button
-                class="tutorial-card reveal"
+                class="tutorial-card"
                 type="button"
                 aria-pressed="false"
                 data-title="Dibujar"
@@ -259,11 +157,10 @@
                 <span data-icon="draw"></span>
                 <strong>Dibujar</strong>
                 <small>Formas, colores y trazos sobre el mapa.</small>
-                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
 
               <button
-                class="tutorial-card reveal"
+                class="tutorial-card"
                 type="button"
                 aria-pressed="false"
                 data-title="Rutas"
@@ -273,11 +170,10 @@
                 <span data-icon="route"></span>
                 <strong>Rutas</strong>
                 <small>Diseña y organiza tus recorridos.</small>
-                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
 
               <button
-                class="tutorial-card reveal"
+                class="tutorial-card"
                 type="button"
                 aria-pressed="false"
                 data-title="Mapas"
@@ -287,11 +183,10 @@
                 <span data-icon="map"></span>
                 <strong>Mapas</strong>
                 <small>Gestiona mapas y zonas sin conexión.</small>
-                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
 
               <button
-                class="tutorial-card reveal"
+                class="tutorial-card"
                 type="button"
                 aria-pressed="false"
                 data-title="Capas"
@@ -301,22 +196,33 @@
                 <span data-icon="layers"></span>
                 <strong>Capas</strong>
                 <small>Elige qué información aparece en el mapa.</small>
-                <em>Probar herramienta <span aria-hidden="true">↗</span></em>
               </button>
             </div>
+            <a class="underlink" href="tutoriales.html">Ver todos los tutoriales</a>
           </div>
-
-          <div class="tutorial-more reveal">
-            <a class="button button-secondary" href="tutoriales.html">Ver todos los tutoriales</a>
-          </div>
+          <div class="tutorial-player">
+              <div class="demo-mode">Demo interactiva · iPhone</div>
+              <div class="iphone tutorial-phone" aria-label="Demo interactiva de Centinela">
+                <div class="iphone-screen tutorial-screen" id="tutorial-preview">
+                  <noscript>Activa JavaScript para probar las herramientas de Centinela.</noscript>
+                </div>
+              </div>
+              <div id="tutorial-guide" class="demo-guide"></div>
+            </div>
         </div>
       </section>
 
-      <section class="section platforms" id="plataformas" aria-labelledby="platforms-title">
-        <div class="shell section-grid section-grid-reverse">
-          <div class="platform-devices reveal">
+      <section class="home-band device-band" id="plataformas" aria-labelledby="platforms-title">
+        <div class="shell device-layout">
+          <div class="device-copy">
+            <p class="atlas-label">iPhone · iPad · Apple Watch</p>
+            <h2 id="platforms-title">Del mapa a la muñeca</h2>
+            <p class="band-intro">Prepara la ruta en el iPad, registra el recorrido con el iPhone y consulta tus waypoints desde el Apple Watch.</p>
+            <a class="underlink" href="especificaciones.html">Ver especificaciones</a>
+          </div>
+          <div class="platform-devices">
             <div class="ipad-mini">
-              <img
+              <img loading="lazy"
                 class="ipad-screenshot"
                 src="assets/images/ipad-map-screen.jpg"
                 alt="Centinela mostrando capas, mediciones y waypoints sobre mapa satelital en iPad"
@@ -324,16 +230,16 @@
             </div>
             <div class="iphone iphone-small">
               <div class="iphone-screen">
-                <img
-                  class="iphone-screenshot"
-                  src="assets/images/iphone-map-screen.jpg"
-                  alt="Centinela mostrando contactos, áreas y waypoints sobre mapa satelital en iPhone"
-                />
+                <video class="device-film iphone-screenshot" controls playsinline preload="none"
+                  poster="assets/images/fondoinicio.jpg" aria-label="Vídeo de la app Centinela">
+                  <source src="assets/videos/inicio.MP4" type="video/mp4" />
+                  <a href="assets/videos/inicio.MP4">Vídeo de la app Centinela</a>
+                </video>
               </div>
             </div>
             <div class="apple-watch">
               <div class="apple-watch-screen">
-                <img
+                <img loading="lazy"
                   class="watch-screenshot"
                   src="assets/images/apple-watch-waypoint.jpg"
                   alt="Centinela mostrando waypoints sobre mapa en Apple Watch"
@@ -341,33 +247,98 @@
               </div>
             </div>
           </div>
-          <div class="section-copy reveal">
-            <p class="eyebrow">Disponible en iPhone, iPad y Apple Watch</p>
-            <h2 id="platforms-title">Optimizada para consultar, planificar y coordinar</h2>
-            <p>
-              En iPhone, Centinela prioriza acceso rápido a mapa, ubicación, waypoints y herramientas.
-              En iPad, ofrece más espacio para revisar capas, rutas y datos de misión.
-              En Apple Watch, mantiene la información táctica clave en tu muñeca para consultar ubicación,
-              waypoints y alertas sin sacar el iPhone.
-            </p>
-          </div>
         </div>
-      </section>
-
-      <section class="final-cta" aria-labelledby="cta-title">
-        <div class="shell reveal">
-          <img src="assets/images/centinela-app-icon.png" alt="" />
-          <p class="eyebrow">Ya disponible</p>
-          <h2 id="cta-title">Prepárate para navegar con precisión</h2>
-          <a
-            class="app-store-badge"
-            href="https://apps.apple.com/us/app/centinela-navegaci%C3%B3n-t%C3%A1ctica/id6766572975"
-            target="_blank"
-            rel="noopener"
-            aria-label="Descargar Centinela en el App Store"
-          >
-            <img src="assets/badges/app-store-es.svg" alt="Consíguelo en el App Store" />
-          </a>
+        <div class="shell product-tools" id="herramientas">
+          <details>
+            <summary><span>Herramientas de la app</span></summary>
+            <div class="tool-grid">
+            <article class="tool-card">
+              <span data-icon="map"></span>
+              <h3>Mapas</h3>
+              <p>Visualiza y trabaja sobre mapas digitales adaptados a la navegación táctica.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="waypoint"></span>
+              <h3>Ir</h3>
+              <p>Busca direcciones o lugares, centra el mapa en el resultado y resalta la zona encontrada.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="sync"></span>
+              <h3>TAK</h3>
+              <p>Conecta la app con servidores TAK, red local CoT y paquetes Meshtastic compatibles.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="layers"></span>
+              <h3>Capas</h3>
+              <p>Activa o desactiva información adicional sobre el terreno según tus necesidades.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="map"></span>
+              <h3>Georreferenciar</h3>
+              <p>Superpone imágenes o PDF sobre el mapa, ajusta sus esquinas y guárdalos como KMZ.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="draw"></span>
+              <h3>Geozonas</h3>
+              <p>Crea geozonas sobre el mapa, define perímetros operativos y consulta avisos al entrar o salir.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="record"></span>
+              <h3>Grabar</h3>
+              <p>Registra tus desplazamientos y guarda recorridos para analizarlos o repetirlos.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="routes"></span>
+              <h3>Rutas</h3>
+              <p>Planifica trazados y referencias para moverte con mayor control.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="waypoint"></span>
+              <h3>Waypoints</h3>
+              <p>Marca puntos clave sobre el mapa para navegación, referencia o coordinación.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="draw"></span>
+              <h3>Dibujar</h3>
+              <p>Traza líneas, zonas, símbolos o anotaciones directamente sobre el mapa.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="measure"></span>
+              <h3>Medir</h3>
+              <p>Calcula distancias y referencias de forma rápida sobre el terreno.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="video"></span>
+              <h3>Video</h3>
+              <p>Accede a funciones de vídeo para mejorar la observación y el seguimiento.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="sync"></span>
+              <h3>Misiones Sync</h3>
+              <p>Mantén la información de misión alineada entre usuarios y dispositivos.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="contacts"></span>
+              <h3>Contactos</h3>
+              <p>Gestiona contactos y elementos conectados dentro del entorno de navegación.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="chat"></span>
+              <h3>Chat</h3>
+              <p>Comunica información relevante entre usuarios durante la operación.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="package"></span>
+              <h3>Paquete Datos</h3>
+              <p>Prepara y comparte conjuntos de información táctica de forma estructurada, incluyendo flujos compatibles con TAK.</p>
+            </article>
+            <article class="tool-card">
+              <span data-icon="medevac"></span>
+              <h3>MEDEVAC</h3>
+              <p>Formulario rápido para evacuación médica y transmisión de información crítica.</p>
+            </article>
+          </div>
+          </details>
         </div>
       </section>
     </main>
@@ -392,9 +363,10 @@
         </nav>
       </div>
     </footer>
-    <script src="i18n.js?v=20260919-official-2"></script>
+    <script src="i18n.js?v=20261206"></script>
     <script src="i18n-extra.js"></script>
     <script src="script.js?v=20260919-demo"></script>
+    <script src="home-news.js" defer></script>
     <script src="app-icons.js?v=20260919-official-2"></script>
     <script src="demo-coordinates.js?v=20260919-official-2"></script>
     <script src="tutorials-extra.js?v=20260919-official-2"></script>

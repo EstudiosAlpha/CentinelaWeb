@@ -2,6 +2,17 @@ const copyrightYear = document.getElementById("copyright-year");
 const i18n = window.centinelaI18n;
 const translate = (text) => i18n?.t(text) || text;
 
+// The external news publisher writes a plain article list into noticias.html.
+if (document.querySelector(".nav-links a[aria-current='page'][href$='noticias.html']")) {
+  document.querySelectorAll(".social-links a[href^='https://whatsapp.com/channel/']").forEach((link) => link.remove());
+}
+
+if (document.querySelector("#contenido .privacy-layout > article > h2 > a[href^='noticias/']")) {
+  const adapter = document.createElement("script");
+  adapter.src = new URL("noticias/publisher-index.js", document.currentScript.src).href;
+  document.head.append(adapter);
+}
+
 if (copyrightYear) {
   copyrightYear.textContent = new Date().getFullYear();
 }
@@ -85,6 +96,9 @@ function buildCookieBanner() {
       <a class="button button-secondary" href="privacidad.html#cookies">${translate("Más información")}</a>
     </div>
   `;
+
+  const privacyLink = banner.querySelector("a");
+  privacyLink.href = new URL("privacidad.html#cookies", document.currentScript.src).href;
 
   banner.querySelector("button").addEventListener("click", () => {
     saveCookieConsent();
@@ -373,6 +387,7 @@ function drawTacticalGrid() {
 function startGrid() {
   if (!canvas || !ctx) return;
   cancelAnimationFrame(animationFrame);
+  if (!canvas.getClientRects().length) return;
   resizeCanvas();
   drawTacticalGrid();
 }
