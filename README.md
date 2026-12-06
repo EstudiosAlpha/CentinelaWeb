@@ -1,6 +1,6 @@
 # Centinela: Navegación Táctica
 
-Web estática y adaptable a móvil para la app iOS **Centinela: Navegación Táctica**, con tutoriales interactivos basados en sus herramientas, menús e iconos.
+Web estática de **Centinela: Navegación Táctica** para iPhone, iPad y Apple Watch. Presenta las funciones de la app, las novedades de cada versión, las especificaciones, la política de privacidad y los canales de soporte.
 
 ## Estructura
 
@@ -8,9 +8,19 @@ Web estática y adaptable a móvil para la app iOS **Centinela: Navegación Tác
 .
 ├── index.html
 ├── especificaciones.html
+├── noticias.html
+├── noticias/
+│   ├── posts.json
+│   ├── news.css
+│   ├── publisher-index.js
+│   └── *.html
+├── privacidad.html
+├── soporte.html
 ├── styles.css
+├── home.css
 ├── script.js
-├── tutoriales.html
+├── home-news.js
+├── tutoriales.html   # redirección a la portada
 ├── tutorials.js
 ├── tutorials-extra.js
 ├── tutorials.css
@@ -38,78 +48,51 @@ Web estática y adaptable a móvil para la app iOS **Centinela: Navegación Tác
 
 ## Ejecutar en local
 
-No requiere dependencias de frontend ni proceso de compilación. Desde la raíz del repositorio:
+Para servir los archivos estáticos desde la raíz del repositorio, ejecuta este comando.
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Abre [la portada](http://localhost:8080/) o [los tutoriales](http://localhost:8080/tutoriales.html).
+Abre la [portada local](http://localhost:8080/) o el [archivo de noticias](http://localhost:8080/noticias.html).
 
-## Tutoriales interactivos
+## Recursos históricos de los tutoriales
 
-`tutoriales.html` presenta ocho categorías: **Waypoints, Dibujar, Rutas, Grabar, Mapas, Capas, MEDEVAC y Misiones Sync**. La portada destaca cinco: Waypoints, Dibujar, Rutas, Mapas y Capas. Las tarjetas usan `data-demo` para abrir la herramienta correspondiente.
-
-Dentro del iPhone, el menú reproduce las 16 herramientas de la aplicación: Mapas, Capas, Grabar, Rutas, Waypoints, Dibujar, Geozonas, Medir, Video, Misiones Sync, Contactos, Chat, Paquete Datos, Medevac 9 Líneas, Ir y Georeferenciar. Las acciones de una herramienta permanecen dentro de sus paneles: por ejemplo, Waypoints reúne creación sobre mapa, coordenadas, archivos, listas, personalización de iconos y opciones de compartir.
-
-La implementación se reparte entre `tutorials.js` y `tutorials-extra.js`. Waypoints, listas, dibujos, rutas y mapas comparten estado durante la sesión de la página: cambiar de herramienta conserva los elementos creados y permite verlos desde Capas o usarlos en otras herramientas. Reiniciar la demo o recargar la página restaura los datos de ejemplo.
-
-- Configuración permite cambiar entre UTM, MGRS, grados decimales (DD) y grados, minutos y segundos (GMS). Las conversiones WGS84 se encuentran en `demo-coordinates.js`.
-- Waypoints admite importación local de GPX y WPT; Rutas, de GPX y KML. Los archivos se procesan en el navegador, con un máximo de 2 MB y 2.000 puntos por archivo. También hay archivos de ejemplo para recorrer el flujo.
-- Dibujar permite configurar círculos, cuadrados y polígonos, color, opacidad y trazado. Rutas permite colocar puntos y guardar el recorrido; Grabar reproduce un desplazamiento de ejemplo.
-- El mapa es una ilustración SVG propia. Los datos importados se representan dentro de esa vista de demostración.
-
-Es una **recreación web guiada con datos de ejemplo**; no ejecuta el motor iOS. La conexión TAK, los envíos, las misiones, MEDEVAC, la descarga de mapas, la cámara y las fuentes de vídeo se simulan. No hay conexión a servidores operativos, envíos reales ni acceso a cámara o ubicación. Las importaciones locales y las descargas de archivos generados por la demo sí se realizan en el navegador.
-
-## Iconos de la aplicación
-
-`app-icons.js` expone `window.CentinelaIcons`, utilizado por las tarjetas, el menú de herramientas y el selector de símbolos. El catálogo incluye **6.943 PNG originales de diez colecciones**, copiados byte por byte desde los recursos iOS, además de doce símbolos base —cuatro de acceso rápido—, los iconos de las 16 herramientas y sus controles nativos.
+La dirección `tutoriales.html` redirige a la portada para conservar los enlaces antiguos. El repositorio mantiene el código de las demostraciones (`tutorials.js`, `tutorials-extra.js`, `tutorials.css` y `demo-coordinates.js`), sus pruebas y el catálogo de símbolos (`app-icons.js` y `assets/app-icons/`). Estos recursos quedan fuera de la carga de la portada.
 
 Los SF Symbols y las formas SwiftUI se exportan mediante `ImageRenderer` a partir de las fuentes de la aplicación. `scripts/export-app-icons.py` genera el manifiesto y `assets/app-icons/`, y verifica con SHA-256 que las copias de los iconos originales coincidan con sus fuentes.
 
-Para regenerarlos se necesita macOS, Python 3 y `swiftc` con SwiftUI/AppKit disponibles. El origen predeterminado es `../Centinela/Centinela`:
+Para regenerar los iconos históricos se necesita macOS, Python 3 y `swiftc` con SwiftUI/AppKit disponibles. El origen predeterminado es `../Centinela/Centinela`.
 
 ```bash
 python3 scripts/export-app-icons.py
 ```
 
-Para usar otra ubicación del proyecto iOS:
+La opción `--ios-root` permite usar otra ubicación del proyecto iOS.
 
 ```bash
 python3 scripts/export-app-icons.py --ios-root /ruta/al/proyecto/Centinela
 ```
 
-En las páginas, el orden de carga es `app-icons.js`, `demo-coordinates.js`, `tutorials-extra.js` y `tutorials.js`, después de los scripts generales e idiomas. Los recursos generados se incluyen en el repositorio; el despliegue no necesita ejecutar el exportador.
-
 ## Verificación
 
-Las pruebas de coordenadas usan el ejecutor integrado de Node.js, sin instalar paquetes:
+Comprueba la sintaxis de los scripts del sitio y el formato de los cambios.
 
 ```bash
-node --test tests/demo-coordinates.test.js
-```
-
-Cubren conversiones UTM/MGRS en ambos hemisferios, Madrid, Córdoba y Sydney, referencias de origen conocidas, límites de entrada, GMS y sus redondeos. Para comprobar sintaxis y formato de los cambios:
-
-```bash
-node --check tutorials.js
-node --check tutorials-extra.js
-node --check demo-coordinates.js
-node --check app-icons.js
+node --check script.js
+node --check home-news.js
+node --check noticias/publisher-index.js
 git diff --check
 ```
 
-La revisión visual se realiza en el navegador: abrir las categorías y el menú de herramientas, crear y editar elementos, alternar capas y comprobar formularios y desplazamiento de paneles en escritorio y móvil.
+En escritorio y móvil, abre una noticia desde la portada y vuelve al archivo de noticias. Revisa el menú, los enlaces a especificaciones, privacidad y soporte, y la redirección desde `tutoriales.html`.
 
 ## Personalización
 
-- Contenido, enlaces y tarjetas: `index.html` y `tutoriales.html`.
-- Apariencia general: `styles.css`; interfaz de las demos: `tutorials.css`.
-- Comportamiento de las herramientas: `tutorials.js` y `tutorials-extra.js`.
-- Catálogo de iconos: regenerar con el exportador; evitar editar el manifiesto generado a mano.
-- Textos y traducciones: `i18n.js` y `i18n-extra.js`.
-- Vídeo principal de la portada: `assets/videos/inicio.MP4`.
-- Capacidades de la app: `especificaciones.html`; imágenes y metadatos sociales: `assets/images` y las cabeceras HTML.
+- La portada se edita en `index.html`. Sus estilos están en `home.css` y los estilos comunes en `styles.css`.
+- El índice de noticias está en `noticias.html`. Las fichas y su manifiesto se guardan en `noticias/`. La portada consulta `noticias/posts.json` mediante `home-news.js` para mostrar las entradas más recientes.
+- Las traducciones se gestionan en `i18n.js`, `i18n-extra.js` y en los bloques por idioma de las noticias.
+- Las especificaciones de la app están en `especificaciones.html`. Las imágenes se guardan en `assets/images/` y los metadatos sociales en las cabeceras HTML.
 
 ## Despliegue
 
@@ -129,9 +112,7 @@ La revisión visual se realiza en el navegador: abrir las categorías y el menú
 ## Notas técnicas
 
 - HTML, CSS y JavaScript puro.
-- Diseño blanco fijo, sin selector de modo claro/oscuro.
-- Ocho categorías de tutoriales, cinco destacadas en portada y 16 herramientas dentro de la demo.
-- Estado compartido en memoria, sin servicio backend para los tutoriales.
+- Diseño adaptable a móvil y escritorio.
 - Textos disponibles en español, inglés, italiano, francés y portugués mediante `i18n.js`.
 - Página independiente de especificaciones técnicas.
 - Referencia al ecosistema TAK.

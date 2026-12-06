@@ -123,6 +123,11 @@ button {
   gap: clamp(1rem, 2vw, 1.8rem);
 }
 
+/* Older news publisher templates can still include the retired page in their menus. */
+:is(.nav-links, .site-footer nav) a[href*="tutoriales.html"] {
+  display: none;
+}
+
 .nav-links a,
 .site-footer a {
   color: var(--muted);

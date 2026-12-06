@@ -103,11 +103,8 @@
   text-decoration: none;
 }
 .field-button svg { width: 1.28rem; height: 1.28rem; }
-.field-button.demo-action svg { width: 1rem; height: 1rem; }
 .download-action { color: #193124; background: var(--field-accent); }
 .download-action:hover { background: #e6f8bb; }
-.demo-action { color: white; border-color: #b7c1b09c; background: #11291e66; }
-.demo-action:hover { background: #223f31; }
 .field-foot {
   display: flex;
   align-items: center;
@@ -180,33 +177,9 @@
 .release-link:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 .release-link:hover img { transform: scale(1.025); }
 
-.studio-band { background: #e9eee3; border-block: 1px solid #dce3d6; }
-.studio-layout, .device-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 8vw, 8rem); align-items: center; }
+.device-band { background: #e9eee3; border-top: 1px solid #dce3d6; }
+.device-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 8vw, 8rem); align-items: center; }
 .band-intro { margin: 1rem 0 1.5rem; max-width: 45ch; font-size: clamp(1.02rem, 1.45vw, 1.18rem); }
-.studio-copy .tutorial-list { display: grid; grid-template-columns: 1fr; gap: 0; margin-bottom: 1rem; }
-.studio-copy .tutorial-card {
-  display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr);
-  grid-template-rows: auto auto;
-  align-content: center;
-  min-height: 76px;
-  gap: .16rem .75rem;
-  border: 0;
-  border-top: 1px solid #bac8b8;
-  border-radius: 0;
-  background: transparent;
-  padding: .65rem .6rem;
-  box-shadow: none;
-  color: var(--field-ink);
-}
-.studio-copy .tutorial-card:last-child { border-bottom: 1px solid #bac8b8; }
-.studio-copy .tutorial-card > .app-tool-icon { grid-row: 1 / 3; align-self: center; width: 25px; height: 25px; }
-.studio-copy .tutorial-card strong { font-size: 1.08rem; }
-.studio-copy .tutorial-card small { font-size: .88rem; color: #4b5c50; }
-.studio-copy .tutorial-card:hover, .studio-copy .tutorial-card.is-selected { background: #d9e3ce; transform: none; }
-.studio-copy .tutorial-card.is-selected { box-shadow: inset 3px 0 #40633d; }
-.studio-layout > .tutorial-player { grid-area: auto; min-width: 0; width: min(100%, 370px); justify-self: center; }
-.studio-layout .tutorial-phone { margin-inline: auto; }
 .device-layout > * { min-width: 0; }
 .device-layout .platform-devices { min-height: clamp(290px, 33vw, 410px); }
 .device-layout .iphone-small::before { display: none; }
@@ -248,7 +221,6 @@
   .field-copy h1 { font-size: clamp(4.2rem, 10.4vw, 5.5rem); }
   .release-grid { gap: 1rem; }
   .release-copy h3 { font-size: 1.32rem; }
-  .studio-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.75rem; }
   .device-layout { grid-template-columns: 1fr; gap: 1rem; }
   .device-layout .platform-devices { width: min(100%, 500px); min-height: 340px; justify-self: center; }
 }
@@ -283,7 +255,6 @@
   .release-card:first-child .release-copy { padding-bottom: 0; }
   .release-copy h3 { font-size: 1.4rem; }
   .release-meta { font-size: .79rem; }
-  .studio-layout { grid-template-columns: 1fr; gap: 1.5rem; }
   .device-layout .platform-devices { min-height: clamp(245px, 78vw, 340px); }
   .device-layout .ipad-mini { height: 64%; width: 76%; border-radius: 18px; border-width: 6px; }
   .device-layout .iphone-small { min-width: 90px; width: 29%; }
