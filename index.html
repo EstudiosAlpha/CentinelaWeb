@@ -20,9 +20,8 @@
     <link rel="icon" href="assets/images/centinela-app-icon.png" type="image/png" />
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="preload" as="image" href="assets/images/sierra.webp" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/instrument-serif-italic.woff2" />
-    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="home.css?v=20261228" />
   </head>
   <body class="home">
     <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
@@ -50,34 +49,37 @@
 
     <main id="contenido">
       <section class="field-hero" id="inicio" aria-labelledby="hero-title">
-        <img class="field-photo" src="assets/images/sierra.webp" width="2000" height="834" fetchpriority="high" alt="" />
         <div class="shell field-layout">
-          <div class="field-compass" aria-hidden="true">
-            <span>N</span>
-            <svg viewBox="0 0 100 100" focusable="false">
-              <g fill="none" stroke="currentColor">
-                <circle cx="50" cy="50" r="44" stroke-width=".65"/>
-                <circle cx="50" cy="50" r="39" pathLength="360" stroke-width="3" stroke-dasharray="1 9"/>
-                <path d="M50 10v7m40 33h-7M50 90v-7M10 50h7" stroke-width="1"/>
-              </g>
-              <g transform="rotate(26 50 50)">
-                <path fill="#d9ef9c" d="M50 24 56 50 44 50Z"/>
-                <path fill="#fff" opacity=".8" d="M44 50 56 50 50 76Z"/>
-              </g>
-              <circle cx="50" cy="50" r="2" fill="#172d24"/>
-            </svg>
-          </div>
           <div class="field-copy">
             <p class="field-kicker">Navegación táctica</p>
             <h1 id="hero-title"><span>El terreno,</span> <em>en tu mano.</em></h1>
             <p class="field-lead">Planifica rutas, marca waypoints y lleva tus mapas sin conexión con Centinela.</p>
             <div class="field-actions">
               <a class="field-button download-action" href="https://apps.apple.com/app/id6766572975"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 12.6c0-2 1.6-3 1.7-3.1-1-1.5-2.6-1.7-3.2-1.8-1.4-.2-2.7.9-3.4.9-.7 0-1.8-.9-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 7 1.2 9.2.7 1.1 1.6 2.3 2.8 2.3 1.1 0 1.6-.7 3-.7s1.8.7 3 .7S17.5 20.5 18.2 19.4c.9-1.2 1.3-2.5 1.3-2.6-.1 0-2.4-.9-2.4-4.2zM14.8 6.1c.6-.8 1.1-2 .9-3.1-1 .1-2.2.6-2.9 1.4-.7.7-1.2 1.9-1 3 1.1.1 2.2-.5 3-1.3z"/></svg><span>Descargar la app</span></a>
+              <a class="field-button gallery-action" href="assets/images/capturas/rutas.webp" aria-haspopup="dialog">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6.5" y="3" width="14.5" height="14.5" rx="2.5"/>
+                  <path d="M3 7v11a3 3 0 0 0 3 3h11M7 14l3.5-3.5 3 3 2-2 5 5"/>
+                  <circle cx="16.5" cy="7.5" r="1"/>
+                </svg>
+                <span>Ver capturas</span>
+              </a>
             </div>
+          </div>
+          <div class="capture-stage" role="group" aria-label="Capturas de Centinela">
+            <a class="capture-phone phone-left" href="assets/images/capturas/waypoints.webp" aria-haspopup="dialog">
+              <img src="assets/images/capturas/waypoints.webp" width="780" height="1691" alt="Waypoints y zonas destacadas en el mapa nocturno" />
+            </a>
+            <a class="capture-phone phone-center" href="assets/images/capturas/rutas.webp" aria-haspopup="dialog">
+              <img src="assets/images/capturas/rutas.webp" width="780" height="1696" fetchpriority="high" alt="Ruta de montaña de ejemplo entre Salida y Mirador" />
+            </a>
+            <a class="capture-phone phone-right" href="assets/images/capturas/dibujos.webp" aria-haspopup="dialog">
+              <img src="assets/images/capturas/dibujos.webp" width="780" height="1691" alt="Polígono dibujado sobre una vista de satélite" />
+            </a>
           </div>
           <div class="field-foot">
             <div class="field-platforms"><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg> iPhone</span><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M18 11v2"/></svg> iPad</span><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="m8 6 1-4h6l1 4M8 18l1 4h6l1-4m3-8v4"/></svg> Apple Watch</span></div>
-            <a class="field-version" href="noticias/2026-12-06-centinela-2-6.html"><span>Última versión</span> <strong>2.6</strong></a>
+            <a class="field-version" href="noticias/2026-12-06-centinela-2-6.html"><span>Notas de versión</span> <strong>2.6</strong></a>
           </div>
         </div>
       </section>
@@ -254,6 +256,25 @@
       </section>
     </main>
 
+    <dialog class="capture-viewer" aria-label="Capturas de Centinela">
+      <form method="dialog" class="viewer-toolbar">
+        <h2 class="viewer-heading" aria-live="polite"></h2>
+        <button class="viewer-close" type="submit" aria-label="Cerrar galería" autofocus>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M6 18 18 6"/>
+          </svg>
+        </button>
+      </form>
+      <div class="viewer-stage"></div>
+      <div class="viewer-options" role="group" aria-label="Elegir captura">
+        <button type="button" data-image="waypoints">Waypoints</button>
+        <button type="button" data-image="rutas">Rutas</button>
+        <button type="button" data-image="dibujos">Dibujos</button>
+        <button type="button" data-image="capas">Capas</button>
+        <button type="button" data-image="relieve">Relieve</button>
+      </div>
+    </dialog>
+
     <footer class="site-footer" id="contacto">
       <div class="shell footer-grid">
         <div>
@@ -273,9 +294,10 @@
         </nav>
       </div>
     </footer>
-    <script src="i18n.js?v=20261206"></script>
+    <script src="i18n.js?v=20261228"></script>
     <script src="i18n-extra.js"></script>
     <script src="script.js?v=20261206"></script>
     <script src="home-news.js" defer></script>
+    <script src="capturas.js" defer></script>
   </body>
 </html>

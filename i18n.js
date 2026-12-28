@@ -8,6 +8,15 @@
   };
 
   const rows = [
+    ["Ver capturas", "View screenshots", "Vedi schermate", "Voir les captures", "Ver capturas"],
+    ["Capturas de Centinela", "Centinela screenshots", "Schermate di Centinela", "Captures de Centinela", "Capturas da Centinela"],
+    ["Notas de versión", "Release notes", "Note di versione", "Notes de version", "Notas da versão"],
+    ["Waypoints y zonas destacadas en el mapa nocturno", "Waypoints and highlighted areas on the map in dark mode", "Waypoint e zone evidenziate nella mappa in modalità scura", "Points de repère et zones en surbrillance sur la carte en mode sombre", "Waypoints e zonas assinaladas no mapa em modo escuro"],
+    ["Ruta de montaña de ejemplo entre Salida y Mirador", "Example mountain route from Salida to Mirador", "Esempio di percorso di montagna da Salida a Mirador", "Exemple d’itinéraire de montagne de Salida à Mirador", "Exemplo de percurso de montanha entre Salida e Mirador"],
+    ["Polígono dibujado sobre una vista de satélite", "Polygon drawn on a satellite map", "Poligono disegnato sulla vista satellitare", "Polygone tracé sur une vue satellite", "Polígono desenhado sobre uma vista de satélite"],
+    ["Relieve", "Terrain", "Rilievo", "Relief", "Relevo"],
+    ["Cerrar galería", "Close gallery", "Chiudi galleria", "Fermer la galerie", "Fechar galeria"],
+    ["Elegir captura", "Choose a screenshot", "Scegli una schermata", "Choisir une capture", "Escolher captura"],
     ["Navegación táctica", "Tactical navigation", "Navigazione tattica", "Navigation tactique", "Navegação tática"],
     ["El terreno,", "The terrain,", "Il terreno,", "Le terrain,", "O terreno,"],
     ["en tu mano.", "in your hands.", "nelle tue mani.", "en main.", "na tua mão."],
@@ -71,7 +80,7 @@
     ["Activa o desactiva información adicional sobre el terreno según tus necesidades.", "Enable or disable additional terrain information as needed.", "Attiva o disattiva informazioni aggiuntive sul terreno in base alle tue esigenze.", "Activez ou desactivez des informations supplementaires sur le terrain selon vos besoins.", "Ative ou desative informacao adicional sobre o terreno conforme necessario."],
     ["Grabar", "Record", "Registra", "Enregistrer", "Gravar"],
     ["Registra tus desplazamientos y guarda recorridos para analizarlos o repetirlos.", "Record your movements and save tracks to analyze or repeat them.", "Registra i tuoi spostamenti e salva percorsi per analizzarli o ripeterli.", "Enregistrez vos deplacements et sauvegardez vos parcours pour les analyser ou les refaire.", "Registe os seus deslocamentos e guarde percursos para os analisar ou repetir."],
-    ["Rutas", "Routes", "Rotte", "Itineraires", "Rotas"],
+    ["Rutas", "Routes", "Itinerari", "Itinéraires", "Rotas"],
     ["Planifica trazados y referencias para moverte con mayor control.", "Plan paths and references to move with greater control.", "Pianifica tracciati e riferimenti per muoverti con maggiore controllo.", "Planifiez des traces et des reperes pour vous deplacer avec plus de controle.", "Planeie trajetos e referencias para se deslocar com maior controlo."],
     ["Waypoints", "Waypoints", "Waypoint", "Waypoints", "Waypoints"],
     ["Marca puntos clave sobre el mapa para navegación, referencia o coordinación.", "Mark key points on the map for navigation, reference, or coordination.", "Segna punti chiave sulla mappa per navigazione, riferimento o coordinamento.", "Marquez des points cles sur la carte pour la navigation, le reperage ou la coordination.", "Marque pontos-chave no mapa para navegacao, referencia ou coordenacao."],
